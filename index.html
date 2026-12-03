@@ -1,0 +1,2203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>IM Patients – Ward 3 &amp; Ward 4</title>
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);--bg:#f3f6f9;--card:#fff;--ink:#1c2733;--mut:#5d6b7a;--acc:#0b7a75;--mk:#fff0a8;--mkb:#e6b800;--bd:#dbe3ea}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#10171d;--card:#18222b;--ink:#e6edf3;--mut:#9aa8b6;--acc:#4fd1c5;--mk:#4a3f00;--mkb:#f2c400;--bd:#2a3743}}
+:root[data-theme="dark"]{--bg:#10171d;--card:#18222b;--ink:#e6edf3;--mut:#9aa8b6;--acc:#4fd1c5;--mk:#4a3f00;--mkb:#f2c400;--bd:#2a3743}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 70px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header{padding:28px 18px 8px;max-width:960px;margin:auto}
+header h1{margin:0;font-size:1.6rem}
+header p{margin:4px 0 0;color:var(--mut)}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);padding:10px 18px;border-bottom:1px solid var(--bd);display:flex;gap:6px;flex-wrap:wrap;max-width:none;justify-content:center}
+nav a{text-decoration:none;color:var(--acc);border:1px solid var(--bd);background:var(--card);padding:2px 9px;border-radius:99px;font-size:.8rem;font-weight:600}
+main{max-width:960px;margin:auto;padding:16px 18px 60px;display:grid;gap:18px}
+section{background:var(--card);border:1px solid var(--bd);border-left:6px solid var(--acc);border-radius:12px;padding:16px 18px;box-shadow:0 1px 3px rgba(0,0,0,.06)}
+section h2{margin:0 0 10px;font-size:1.35rem;color:var(--acc);letter-spacing:.02em}
+.n{white-space:pre-wrap;overflow-wrap:anywhere}
+mark{background:var(--mk);color:inherit;border-bottom:2px solid var(--mkb);border-radius:3px;padding:0 2px;font-weight:600}
+.tag{font-size:.7rem;font-weight:700;letter-spacing:.04em;vertical-align:middle;margin-left:8px;padding:2px 9px;border-radius:99px;border:1px solid var(--acc);color:var(--acc)}
+
+.tabs{display:flex;gap:8px;max-width:960px;margin:14px auto 0;padding:0 18px}
+.tabs button{flex:1;font:inherit;font-weight:700;padding:10px;border-radius:10px;border:1px solid var(--bd);background:var(--card);color:var(--acc);cursor:pointer}
+.tabs button[aria-selected="true"]{background:var(--acc);color:var(--card);border-color:var(--acc)}
+.tools{max-width:960px;margin:12px auto 0;padding:0 18px}
+.tools input{width:100%;font:inherit;padding:9px 12px;border-radius:10px;border:1px solid var(--bd);background:var(--card);color:var(--ink)}
+.hint{flex-basis:100%;text-align:center;color:var(--mut);font-size:.8rem;font-weight:600}
+.ward{display:none}.ward.on{display:grid;gap:18px}
+#empty{display:none;text-align:center;color:var(--mut);padding:30px}
+</style>
+</head>
+<body>
+<header><h1>IM Patients</h1><p>Ward 3 &amp; Ward 4 · Beds 1–24 · working diagnoses and differentials highlighted</p></header>
+<div class="tabs" role="tablist">
+<button role="tab" id="t3" aria-selected="true" data-w="3">Ward 3</button>
+<button role="tab" id="t4" aria-selected="false" data-w="4">Ward 4</button>
+</div>
+<div class="tools"><input id="q" type="search" placeholder="Search notes in this ward (e.g. meropenem, cirrhosis)…" aria-label="Search notes"></div>
+<nav id="nav"></nav>
+<main>
+<div id="ward3" class="ward on">
+<section id="w3-bed1" data-bed="1"><h2>Bed 1 <span class="tag">DISCHARGED</span></h2><div class="n">IM NOTES 3/12/26
+-----------
+
+39yo F, 3months post delivery. Admitted for DKA with severe metabolic acidosis and AMS with GCS:13/15 on admission Later intubated developped septic shock sec to HAI and had 4 cardiac arrests with succesfull cprs in icu Later improved
+
+
+issue: No New Issue
+
+PE: 
+bp 133/88 hr 89 spo2 of 95 on ra and rr of 15 morning glycemia of 202 mg/dl
+healed tracheostomy scar 
+CNS:alert gcs 15/15 no fnd
+CVS:colored conjuctiva warm extremities and strong peripheral pulses with s1 and s2 audible with no added sounds
+RES:symmetrical chest rise with clear lungs on auscultation
+GI:soft abdomen non tender and not distended 
+MSK:healing pressure ulcers on the arm and on the sacrum
+
+Labs: Hypomag of 0.5, procalcitonin 0f 0.17 from 15 wcc of 12 from 15 and crp of 122 from 150
+ 
+
+CT brain non contrasted: Grade 1 Diffuse Axonal brain injury
+Echocardiography: Right Ventricular pressure overload and mild pulmonary hypertension. 
+CTPA report : 
+Pleural  based wedge shaped consolidation in the right lower lobe, suspicious for pulmonary infarction. 
+Mild bilateral pleural effusions, greater on the left, with associated left basal compressive atelectasis.
+Cardiomegaly with right atrial enlargement and moderate pericardial effusion.
+
+
+<mark>Dx: 1. DKA-resolved
+      2. T2dm
+      3. Suspected Pulmonary Embolism+ Heparin Induced Thrombocytopenia
+      4. Hypomagnesemia
+      5. Healed pressure sores</mark>
+     
+Assessment: Improving 
+
+PLAN: 
+Discharge today on 
+
+1.Diabetes Mellitus
+----------------------
+-NPH insulin 14--0--12
+-ON IR  give 8-8-6
+-Metformin 500mg bd 
+
+2. pulmonary embolism
+-------------------------------
+-keep rivaroxaban 20mg od
+
+3.constipation
+----------------
+Keep bisacodyl 5mg od 3/7</div></section>
+<section id="w3-bed2" data-bed="2"><h2>Bed 2</h2><div class="n">IM NOTE on 3/12/26
+----------
+
+43 Y OLD F
+Left leg infected wound / diabetic foot 
+b/g uncontrolled DM  Hba1c:16.8% on Insulin Lente 20--0--20 and IR: 8--8--8.
+Hypertension on amlozaar 1tab od 
+
+psh:c/s 4 times
+      right index finger disarticulation
+S no new issue today
+O/ awake gcs 15/15 , no focal neurological deficit , supra pubic tenderness , Left leg wound  with blackish discoloration 
+Echocardiography:nomal and ecg normal sinus 
+Labs: elevated creatinine  and albuminuria+ since 2023 ckd3b with egfr of 40.8
+
+Abdominal U/S 25/11:
+-? venous incompetency in both sapheno-femoral and/or sapheno-popliteal junction (L&gt;R) with  
+left leg, ankle and foot ulcer
+Skin thickening of the left leg, ankle and foot
+extensive subcutaneous oedema of the both legs, ankle and feet
+both lower legs multiple tiny phleboliths
+enlarged bilateral great and small saphenous veins
+
+-? Peripheral arterial disease with bilateral popliteal, anterior tibial, tibio-peroneal trunk, posterior tibial, peroneal and dorsalis pedis arteries extensive calcified atherosclerotic plaques
+
+-Minimal lateral displacement of both patella with free fluid in both supra patellar bursa- ? medial patellofemoral ligament injury 
+
+-Ealy degenerative knee joints disease
+ U/S FEATURES OF CHOLELITHIASIS 
+
+<mark>A/Left leg necrotizing soft tissue infection  ??
+on Uncontrolled DM, Hypertension, possible Diabetic kidney diseases /ckd??</mark>
+EGFR:33ml/min/1.73 m²,  Stage IIIb   wound swab on  13/11/26 :Acinetobacter species resistant to antibiotics but sensitive to only amikacin but recent wound swab on 1/12/26 revaled klebsiella sensitive to imipenem  
+
+Plan:
+-----
+
+-Start iv meropenem 1g bd
+- keep Losartan h 1tab od 30/7
+- Keep Insulin Lente 24--0--8 IU 
+and IR:10-10-10 IU
+-  glycemia : 140-180mg/dl  
+
+
+For PAIN: 
+- Keep paracetamol iv 1g tds 
+- Keep morphine sc 5mg prn
+- Diabetic mobile team follow up</div></section>
+<section id="w3-bed3" data-bed="3"><h2>Bed 3</h2><div class="n">ADMISSION NOTE
+he complains of chronic abdominal pain for more than 1 year associated with hematochezia and melena sometimes no vomiting no weight loss reported 
+no use of nsaids 
+
+labs requested to day showed anemia of hb of 4.5
+soft no mass non left upper quadrant tenderness
+<mark>-iron deficiency 
+-to r/o gastric ulcers or gastritis
+-r/o colon mass</mark>
+
+
+PROGRESS IM NOTES 3/12/26
+
+39YRS M PT 
+
+<mark>+IGV 1
++Pancreatic pseudocyst
++T3c DM??</mark>
+
+O/E 
+BP 132/75 HR 28 SPO2 93 ON R.A HR 99 AND RR OF 14
+
+CNS: ALERT GCS 15/15 NO FND 
+CVS: MILDLY PALE CONJUCTIVA WITH WARM EXTREMITIES AND STRONG PERIPHERAL PULSES WITH S1 AND S2 AUDIBLE WITH NO ADDED SOUND 
+RES:SYMMETRICAL CHEST RISE WITH CLEAR LUNGS ON AUSCULTATION 
+GI:EPIGATSRIC TENDERNESS,LEFT FLANK TENDERNESS NO VIRCHOW OR SMJ NODULES 
+GU:NORMAL MALE GENITALIA
+MSK: NO LL EDEMA OR LESION OF ANY KIND
+
+RECENT LABS IDA OF 7.7 WITH PLTS OF 310 , CRP OF 111 AND PROCALCITONIN OF 12 AND WCC OF 6 FROM 12 
+ABDOMINAL MRI DONE REVEALED PANCREATIC PSEUDOCYST
+EGD REVALED IGV1
+RECENT U/S REVEALED NO EVIDENCE OF PANCREATIC ABSCESS
+
+<mark>ASS PANCREATIC PSEUDOCYST</mark>
+
+PLAN 
+DO  A1C AND PROCEED WITH RDV AT KFH FOR GASTRIC VARICES SCLEROTHERAPY
+KEEP FERCEFOL 1TAB BD 30/7
+KEEP IV BUSCOPAN 20MG BD 3/7
+KEEP OMEPRAZOLE 20MG BD 3/7
+GIVE IV PCT 1G TDS 
+GIVE IV FLUIDS 1L OF RL IN 24hr
+KEEP MORPHINE SC 5MG QID</div></section>
+<section id="w3-bed4" data-bed="4"><h2>Bed 4</h2><div class="n">Neurology notes : consultant DR KAJENEZA ,RESIDENT Longin,charlotte,consolee,liliane and Bwiza.
+
+
+A 61 Known with  DM  3years and RVD for 10yrs on meds respectively
+with 1years hx of progressive lower limbs weakness late she developed  chest pain +  low back pain radiating to the both lower limbs
+
+S:NO NEW ISSUE,HAD RDV FOR ENMG TOMORROW&gt;&gt;SHIFTED 
+ 
+O/E: 
+-BP of 111/75,SPO2: 95%,HR:99,T:36.4
+-CNS; alert gcs 15/15 no fnd motor power of 4/5 on both lower ll with preserved senses pain vibration and proprioception negative clonus and no babinski
+-RS:symmetrical chest rise with clear lungs on auscultation 
+-GI:soft abdomen not distended mildly tender in epigatsrium
+
+#CT of thorax with contrast reveals no evidence of tumor but subtle sternal defect likely fracture
+#MRI OF WHOLE SPINE:Mild paracentral disc herniation with lateral recesses narrowing at C5C6
+Ligamenta flava hypertrophy at C4C5, C5C6 and C6C7
+Diffuse osteoporosis with thoracic vertebral planna
+Lumbar spine muscles spasm
+Paracentral disc herniation with lateral recesses narrowing at L3L4 and L4L5
+Posterior disc bulging with mild nerve roots impingement at L5S1
+
+<mark>#impression :-peripheral neuropathy on DM vs HIV associated neuropathy
+                    -lumbar radiculopathy</mark>
+                 
+Plan :
+-ENMG PLAN POSTPONED TO MONDAY!
+-Keep myospasm 1tab bd
+-keep levonox s/c 40mg od
+-keep po paracetamol 500mg 2 tabs tid
+-keep pregabalin 150mg tabs 1 tab od
+-keep Fastum  gel  2app /d  
+-keep Nucleoforte 1tab bid 30d  
+-keep Diamicron MR 60mg OD
+-keep Galvus MET 50/500mg  BID  
+-keep Dapagliflozin 10mg OD 
+-physiotherapy follow up
+-keep antiretroviral medications (TDF/3TC/DTG) 1 tab od AT 20h</div></section>
+<section id="w3-bed5" data-bed="5"><h2>Bed 5</h2><div class="n">NOTES FROM MENTAL HEALTH DEPARTMENT BY Dr. Pelagie under supervision Dr AYINKAMIYE
+
+Source of information: herself and her daughter/CARETAKER
+
+Day 1 complaint:
+-excessive talkativeness
+-Difficulty falling asleep
+
+S: NO NEW COMPLAIN, She started to sleep well and words are minimizing
+
+The symptoms started 6 days ago with excessive talkativeness; the words are related to the situation around. She sometimes has sudden episode of crying without immediate stimulant then after she started to have difficulty in sleeping to the level of spending the whole night without sleeping but also the following day she keep being fully awake.
+Denied flashback, no nightmares, no appetite loss
+
+During 2023 she got heated by a motorcycle /  RTA , She spent about a week in comatous status then after resolving till now she experience persistent headache which doesn't respond well on paracetamol.
+
+PLAN:
+
+-Keep initiated po haldol tab 5MG, S: 1.25mg noct 5/7
+
+IM NOTES 
+
+97YRS F PT 
+
+<mark>+LOBAR PENUMONIA 
++HTN 
++PTB??</mark>
+
+S Logorrhea
+O
+BP 127/85 HR 75 SPO2 93 ON NASAL CANNULA WITH RR OF 15
+CVS COLORED CONJUCTIVA , WARM EXTREMITIES AND STRONG PERIPHERAL PULSES 
+WITH S1 AND S2 AUDIBLE WITH NO ADDED SOUNDS 
+RES CRACKLES ON LEFT LUNG 
+GI SOFT ABDOMEN NON TENDER NOT DISTENDED 
+
+<mark>ASS LOBAR PNEUMONIA 
+       PTB ??
+       HTN</mark>
+
+PLAN 
+
+
+TO DO HEART U/S AND EKG TODAY 
+HOLD CEFTRIAXONE 1G BD 1/7
+GIVE SC LOVENOX 40MF OD
+HOLD AMITRIPTYLLINE 25MG OD AND START PO HALDOL 5MG
+KEEP IV PCT 1g TDS 
+KEEP PO PHENYTOIN 100MG TDS
+KEEP PO NIFEDIPINE 20 MG BID
+KEEP OMEPRAZOLE 20MG BD</div></section>
+<section id="w3-bed6" data-bed="6"><h2>Bed 6 <span class="tag">DISCHARGED</span></h2><div class="n">IM notes on 3/12/26
+
+77 year old female known with COPD
+
+<mark>+PNA SUPERIMPOSED ON COPD
++COPD</mark>
+
+S/ No new issue today 
+O/
+bp 128/89 hr 97 spo2 of 94 on nasal cannula
+Alert, No focal neurological deficit
+Spo2 of 98 On O2 Nasal Cannula on 3L 
+No wheezing on auscultation
+CTPA : Centrilobular emphysema
+
+<mark>A/ Superimposed PNA (resolved)
+    Htn
+    COPD</mark>
+
+PLAN: 
+Discharge
+.home oxygen
+.Salbutamol inhaler 2puff PRN
+.beclomethasone 2 puff BD 
+.Nifedipine 20mg bd 30/7
+.bisacodyl 5mg od
+.bronquidiazina 1o mls tds</div></section>
+<section id="w3-bed7" data-bed="7"><h2>Bed 7</h2><div class="n">IM NOTE 3/12/26
+
+Reviewed a 38-YO Female  patient  post palliative   PTB at   KFH on  
+Obstructive jaundice sec to  Head of pancreas tumor
+
+S/ PTBD Leaking green discharge
+O/ T: 37.6
+bp :131/ 84 hr 92  spo2 96 on R.a and RR of 15
+CNS:GCS 14/15 , no  focal  neurological  deficit,alert
+GI: icteric scleras with diffuse abdominal tenderness with mild lower pitting oedema
+ptbd insitu draining
+msk mild ll pitting oedema
+
+ABD CT SCAN: head of pancreas tumor with mass effect
+Chest  CT scan  : no  features  of  pulmonary  mets  
+pending  biopsy  from KFH 
+
+<mark>Ass: Hospital acquired infection</mark> 
+
+PLAN:
+
+Do Daily wound dressing 
+R/ IV Meropenem 1g TID 7/7
+R/ IV Vancomycin 500mg BD 7/7
+Keep S/C Morphine 10mg PRN
+Keep Duphalac 30ml tds 
+Keep Fefol 1tab bid
+Keep IV  fluid RL 1L/24
+Advise frequent small portion intake
+Keep po Omeprazole 20mg bid
+Keep IV ondansetron 8mg tds
+Keep tranxene 5 mg od po
+Keep S/C Levonox 40mg od</div></section>
+<section id="w3-bed8" data-bed="8"><h2>Bed 8</h2><div class="n">IM NOTES 
+
+46YR F WITH RVD
+<mark>+CKDG5
++REFRACTORY ASCITES 
++Steroid Induced DM</mark>
+
+S NO NEW ISSUE  
+O
+BP 137/80 HR 78 SPO2 98 ON R.A WITH RR OF 14
+CNS ALERT GCS 15/15 NO FND
+CVS COLORED CONJUCTIVA , WARM EXTREMITIES AND STRONG PERIPHERAL PULSES WITH S1 AND S2 AUDIBLE WITH NO ADDED SOUNDS 
+RES SYMMETRICAL CHEST RISE WITH CLEAR LUNGS ON AUSCULTATION 
+GI MODERATELY DISTENDED ABDOMEN WITH SHIFTING DULLNESS AND + FLUID THRILL 
+MSK LL PITTING OEDEMA GRADE 1
+
+LABS
+RECENT U/S REVEALED NO SONOGRAPHIC FEATURES OF CIRRHOSIS NOR HEPATIC LESION 
+BUT RECENT A1C IS 11.1 morning glycemia is 343
+
+
+PLAN 
+1.keep IV Lasix 80 mg tds
+2.keep Supixa 5 mg od
+3.tab crestor 10mg od
+4.Give basal bolus Levemir 18 iu od (nocte) and IR 6--6--6 iu</div></section>
+<section id="w3-bed9" data-bed="9"><h2>Bed 9 <span class="tag">GOOD CASE</span></h2><div class="n">IM NOTES 
+
+44YR M WITH LONGSTANDING 
+
+<mark>+DECOMPENSATED LIVER CIRRHOSIS</mark>  
+
+
+S ABDOMINAL DISCOMFORT 
+O
+BP 121/88 HR 67 SPO2 98 ON R.A WITH RR OF 14
+CACHECTIC WITH MODERATELYDISTENDED ABDOMEN WITH CAPUT MEDUSAE AND EVERTED UMBILICUS
+LOWER LIMB PITTING EDEMA GRADE 3 
+
+LABS HYPONA OF 129 , HYPOALBUMINEMIA OF 23
+
+PLAN
+KEEP LACTULOSE 10MLS TDS
+KEEP TAB ALDACTONE 100MG OD 
+KEEP IV LASIX 40MG BD 
+KEEP CEFTRIAXONE 1G OD 4/7
+TO DO MULTIPHASE ABDOMINAL CT SCAN TODAY</div></section>
+<section id="w3-bed10" data-bed="10"><h2>Bed 10</h2><div class="n">PSYCHIATRIC NOTES
+
+A 46 Y.O F PATIENT ADMITTED WITH:
+
+<mark>+T2DM 
++NEUROGENIC BLADDER
++CKD4
++HTN
++PANCREATIC INSUFFICIENCY</mark>
+
+INTERNAL TRANSFER DUE TO INSULTING EVERYONE AROUND HER
+
+THE SYMPTOMS STARTED TODAY  MORNING WITH REFUSAL TO HAVE EYE CONTACT, REACT ON VERBAL AND PHYSICAL STIMULATION BUT WHEN THEY TRIED TO FORCE HER SLEEPING POSITION SHE FELT DEEPER PAIN AND THEN REACTED WITH VERBAL AGRESSIVITY OF BLOCKING THEM TO KEEP CARING HER IN ANY WAY AS SHE FOUND THAT SHE IS NOT BEING CURED WELL.
+
+MSE: ON SICK BED, IN SEMI-SITTING POSITION, SPONTANEOUS EYE OPENING WHEN HER NAME IS CALLED, MUTED, MELANCHOLIC MOOD CONGRUENT TO HER AFFECT, VERBAL AGRESSIVITY WHEN REQUESTED TO ANSWER WITH ATLEAST ONE WORD, NOT COOPERATIVE, LINEAR AND GOAL DIRECTED SPEECH; THOUGHT, COGNITION, RISK ASSESSMENT, CONCENTRATION, ... NOT ASSESSED AS SHE HAS POOR COMMUNICATION
+
+<mark>Ddx: ADJUSTEMENT DISORDER</mark>
+
+PLAN:
+KEEP INTERNAL MEDICINE ONGOING MEDICATIONS &amp; MANAGEMENT
+DO PSYCHOLOGICAL ASSESSMENT WITH CLINICAL PSYCHOLOGIST LILIANE UMUHIRE</div></section>
+<section id="w3-bed11" data-bed="11"><h2>Bed 11</h2><div class="n">IM NOTES 3/12/26
+
+70-YO F 
+
+<mark>-Endobronchial carcinoma
+-PE
+-OESPHAGITIS</mark> 
+
+S/ Cough
+
+VITALS: BP 109/85  HR 104  SPO2 96 ON NASAL CANNULA 3L/MIN
+GCS 15/15, no signs of neorlogical deficit
+Chest expands bilaterally, with absent  breath sounds on the R lung with stony dull on the r lung ,S1 and S2 are audible, regular, but tachycardic 
+No ll limb edema
+
+LABS URINALYSIS REVALE E COLI SENS TO MEROPENEM
+<mark>Ass: Disease progression
+       HA(uti)</mark>
+       
+      
+PLAN: 
+R/ 
+Keep O2 supplementation with nasal cannula then monitor spo2 
+Keep IV ondansentron 8mg TID
+Keep IV Omeprazole 40mg bd
+Keep Becoactin syrup 10ml tid after  ondansetron  administration 
+Keep S/C Lovenox 40mg bid
+Keep iv pct 1g tds
+Keep Iv MEROPENEM 1G TDS 4/7
+Give Bronquidiazina 10 mls tds 5/7</div></section>
+<section id="w3-bed12" data-bed="12"><h2>Bed 12</h2><div class="n">THORACIC SURGERY
+=============
+
+34 YRS F PT 
+
+<mark>EMPYEMA THORACIS</mark> 
+
+S DRY COUGH 
+O 
+BP 121/66 HR 98 RR OF 15 AND SPO2 OF 98 ON R.A
+CNS ALERT GCS 15/15 NO FND
+CVS COLORED CONJUCTIVA , WARM EXTREMITIES AND STRONG PERIPHERAL PULSES WITH S1 AND S2 
+RES SYMMETRICAL CHEST RISE WITH STONY DULL ON THE LEFT LUNG AND ABSENCE OF BREATH SOUNDS ON THE LEFT LUNG
+GI SOFT NON TENDER NOT DISTENDED WITH NO ROGANOMEGALLY APPRECIATED
+
+CT SCAN OF THE CHEST: LEFT LARGE MULTILOCULATED PLEURAL COLLECTION WITH PLEURAL THICKENING SUGGESTIVE OF EMPYEMA 
+
+PLAN 
+Thoracotomy tomorrow
+anesthesia review Today
+pre-op labs
+book 3 units of PRBC
+sign informed consent signs
+keep IM care</div></section>
+<section id="w3-bed13" data-bed="13"><h2>Bed 13</h2><div class="n">IM note: Dr marcellin  Resident Aime Kagina and team
+
+69 y o female pt known with DM for 7 years on IL &amp; IR
+
+
+3 month ago progressive hx of  abd distension and bloating and history of hospitalization at Masaka 1 week ago due to GIB /Melena and hematesmesis where she has receive transfusion all these associated with LUQ pain with peri-umbilical radiation following  1year hx of come and off umbilical hernia 
+
+ROS  NO jaundice, has b/l pitting oedema, no vomit
+
+
+She has a positive smoking(traditional) and alcohol history 
+
+
+PMH: no other chronic diseases reported 
+
+DRUG HX :JULY /  2024 
+diabetes mellitus since 7 years ago and put on insulinotherapy since january this year because of uncontrolled dm
+insuline nph 12-0-12iu
+insuline rapide 5-0-5iu
+tab vildagliptin 50mg bd
+
+Issue: Abdominal distension
+
+P/E:
+Patient is well oriented and alert, GCS 15/15, no neurological focal deficit
+CVS: S1 and S2 audible, no added sounds
+RS: Decreased sounds at the lower lung base
+GIT: Tender abdomen , moderate distended  with pain around the umbilicus, umbilical protrusion
+MSK: Bilateral LL edema grade 2
+
+LABS:UREA 8.3 CRAET :106.3  NA 133  K 4.9
+
+HYPOALBUMINEMIA : 16  HB :6.6 transfused,control 26th /11/2026 plt: 53 control hb : 7.6 plt 72 
+
+recent hb 7.3 plt 57 urea 8 creat 112
+
+HCV DETECTED 1120000 IU/ml
+
+labs on 2nd 11/2026
+urea 6.4  creat 74.7 k 4.5  HB:9.8  PLT : 58 
+
+ABD U/S: CIRRHOSIS , ASCITES UMBILICAL HERNIA 
+
+EGD 
+large esophageal varices with red signs
+GOV 1
+Mild Portal hypertensive gastropathy
+BANDING  NOT  DONE   DESATURATION AND COUGH
+
+
+<mark>DDX:
+
+UGIB on esophageal varices on  cirrhosis? hcv  r/o PUD 
+ANEMIA OF ACUTE BLOOD LOSS
+Umbilical hernia
+aki vs hepatorenal sd??</mark>
+
+ass: transfused prbc platelete
+
+Plan
+----
+
+Ceftraxone IV 1g bid D5
+Flagyl iv 500mg tid D4
+Carvedilol 6.25 mg BID
+
+- hold esomeprasole iv 40mg od
+- follow up stool h pylori results
+
+DM
+long acting s/c 12 iu  evening at 20h00
+rapid insulin s/c 8-8-8 iu 
+glycemia : 140-180mg/dl
+
+
+itching and neuropathy:
+nat b po 1 tab od 30/7
+cholecyteramine po 4g od 7/7
+
+keep diuretics : 
+po lasix 40mg od 
+po aldactone 100mg od</div></section>
+<section id="w3-bed14" data-bed="14"><h2>Bed 14</h2><div class="n">MEDICAL NOTE DR MARCELLIN RESIDENT AIME AND TEAM 
+
+38 yo F presented with 3d hx of productive cough , subjective fever associated with SOB more on exertion 
+
+
+<mark>DDX
+
+1. suspected advanced lung malgnancy vs breast malignancy with brain metasisis</mark>
+
+
+
+IMAGING : SHOW massive Lt pleural effusion AND brain mass with cerebral edema and left breast asymetrry with axillary lymph nodes 
+
+
+O/ AWAKE GCS 15/15 , NOW after pleural tab no features of respiratory distress, decreased air entry L&gt; R
+
+
+
+INVESTIGATIONS REPORT : 
+
+Brain CT: 
+1.Multiple rim-enhancing intra-axial cerebral masses with extensive surrounding vasogenic oedema, highly suspicious for cerebral metastases in the appropriate clinical context.
+
+2.Significant associated mass effect with approximately 12 mm rightward midline shift and partial compression of the left lateral ventricle.
+
+3.In the setting of a massive left-sided pleural effusion, an underlying thoracic primary malignancy with cerebral metastatic disease is a major consideration
+
+
+
+Chest CT:
+1. Massive left pleural effusion with complete left lung collapse and significant rightward mediastinal shift.
+
+2.Heterogeneous appearance of the collapsed left lung, with possible underlying necrotic changes. An underlying pulmonary malignancy cannot be excluded.
+
+3.Left breast asymmetry and heterogeneity with enlarged left axillary lymph nodes, highly suspicious for an underlying breast malignancy.
+
+Multiple sclerotic thoracic cage lesions, predominantly involving the vertebral bodies, suspicious for osseous metastatic disease.
+
+Trace pericardial effusion.
+
+Overall findings are highly suspicious for advanced malignancy, with breast carcinoma and associated pleural, nodal, osseous and brain metastatic disease being a major consideration
+
+
+
+Plan:
+1.dexamethasone iv 8mg tds 
+
+2.phenytoin iv 100mg tid 
+
+paracetamol iv 1g tid 
+
+3.monitor vital signs  glycemia 
+
+4 pleural fluid analysis was initially taken but patient paid later and sample discarded</div></section>
+<section id="w3-bed15" data-bed="15"><h2>Bed 15</h2><div class="n">IM NOTE DR marcellin  AND TEAM
+
+60 yr old female known with HFpEF, HTN, , DM type 2 and confirmed severe plimonery hypertension on CT scan.
+
+<mark>DDX: 
+
+ Right heart failure/ corpulmonale  
+ Pulmonary HTN 
+ Possible CAP   
+ AKI resolving</mark>
+     
+issue: abdominal discomfort and joint pain 
+
+p/e:awake , gcs 15/15 , no limb weakness
+no features of respiratory distress 
+no limb edema , soft not distended abdomen 
+
+investigation done 
+
+LABS-04/11/2026
+U&amp;Es: Urea:3.3 Cr:81.1 Na: 139 K+: 4.8 Albumin: 34
+FBC: Hb: 9.5 MCV: 74.5 WBC:9.63 Plt: 209
+
+7/10/2026 CTPA:
+No CT evidence of acute pulmonary embolism.
+Severe main pulmonary artery dilation with marked right atrial and right ventricular enlargement, consistent with severe pulmonary hypertension with cor pulmonale. 
+
+6/10/2026 HEART U/S:
+Right heart failure/ corpulmonale  EF: 66%
+Pulmonary HTN       
+ECG : A FIB
+
+Lab on  Urea: 5.9, Cre: 89.5, K: 5.2, Na: 137,  GGT: 633, ESR: 5, WBC  10.7  Hb  10.2   MCV  71.2   Plt 388  Neu  72.5  Lymp  14  Eson  0.4 CRP 8.1   Malaria smear was NEGATIV, Urine culture was negative w/ growth
+
+
+
+PLAN  : 
+
+1 now in process for home oxygen before discharge 
+
+2. DM
+-insulin changed to MIXTARD s/c 16-0-16iu 
+-keep vidagliptinmetformin 50/1000mg bid 
+- Dapagliflozin (10 mg OD)
+glycemia:140-180mg/dl
+
+3. HF:
+     -keep  IV Lasix 40 mg TID at discharge po 80mg tid
+    - aldactone po 25mg od
+    - Rivaroxaban (20 mg OD), 
+    - Omeprazole (20 mg BID),
+    - Sildenafil (25 mg TDS), 
+
+4. Monitor:- Urine output daily and please document along with vitals</div></section>
+<section id="w3-bed16" data-bed="16"><h2>Bed 16</h2><div class="n">NEPHRO NOTES: DR OSWALD AND TEAM
+
+
+63 M, PT admitted for 
+
+<mark>ESRD on chronic HD on Diabetic, HTN, Anemia of chronic diseases</mark> 
+
+
+last session 2 days ago and was uneventful,consulted with sudden dizziness vertigo and malaise w/o loss of conscious, no vomiting, not in distress
+
+home medication: 
+1.Tab Nifedipine 40mg BID, 
+2.Tab atenolol 50mg po od 
+3.Tab Vildagliptin 50mg OD,
+4.Tab Losartan 50mg OD
+5. EPO 4000 thrice weekly 
+6.  iron sucrose 100mg once weekly
+
+o/ awake no focal neurological deficit , 
+no features of respiratory distress
+mild pallor conjunctivor 
+
+LABS: K 5.4  HB 7.1 PLT 286 MCV 73.8 
+
+<mark>ASS: ANEMIA OF CHRONIC DISEASES</mark>
+
+plan: 
+
+DO HD TODAY: UF 2.5L, DURATION 4HOURS, QB/QD 250/500, HEPARINE INFUSION PER PROTOCAL
+TRANSFUSE 2 UNIT PRBC during HD 
+
+to continue:
+s/c EPO 8000 ui X weekly and IV iron sucrose 100mg once weekly
+po Nifedipine 40mg BID, 
+po  atenolol 50mg po od 
+po  Vildagliptin 50mg OD
+po Losartan 50mg OD
+
+monitor bp &gt;90/60 hr &gt; 60 glycemia and temp</div></section>
+<section id="w3-bed17" data-bed="17"><h2>Bed 17</h2><div class="n">MEDICAL NOTE DR OSEE RESIDENT AIME AND TEAM 
+
+75 Y OLD F PT 
+
+consulted with 
+sob,fever for 1 day on chronic dry cough since many years ,denied night sweet 
+she is known to be smoker for many years and known with lung fibrosis
+
+ISSUE: epigastric pain , nausea no vomiting 
+
+SPO2 92% on NASAL CANNULA 101/63  HR 78 TEMP 36.3
+P/E: awake gcs : 15/15 no focal neurological deficit
+bilateral basal lung crackles , no features of RD,
+no bilateral lower limb edema 
+
+labs plt 93 hb 16  thrombocytopenia 
+
+<mark>DDX: COPD / SUPERIMPOSED PNA 
+       dyspepsia syndrome r/o PUD ???</mark>
+       
+PLAN: 
+1.incvestigations today:
+
+DO HRCT SCAN
+DO STOOL EXAM , H PYLORI 
+DO FBC CONTROL TODAY 
+
+2.EPIGASTRIC PAIN: 
+OMEPRASOLE PO 20MG BID 7/7
+
+3.pna: 
+IV CEFTRIAXONE 1G BID D3
+AZITHROMYCIN 500MG OD D3
+IV PARACETAMOL 1G PRN IF FEVER 
+
+4.hypoxia 
+ON NASAL CANNULAR 02 2l/min / TRY TO WEAN
+
+MONITOR BP IF ABOVE 140 TO START ANTI HTN</div></section>
+<section id="w3-bed18" data-bed="18"><h2>Bed 18</h2><div class="n">IM NOTE: DR OSEE, RESIDENT AIME KAGINA AND TEAM 
+
+
+A 58 years old male patient admitted for difficulty in feeding, post prandial vomiting associated with general body weakness ,anemia 
+
+<mark>Ddx:
+Advanced obstructing Lower esophageal tumor / well differentianted ADK on biopsy</mark>
+
+EGD:
+-gastroesophageal tumor FcSEMS 23x120 mm stent deployed without immediate complication 
+-esophageal candidiasis
+
+EVENT : took last night some fluid and passing after stent 
+
+O/
+ Ill looking,cachectic and wasted
+
+
+P/E
+  GIT: soft tender episatrium , cachectic , wasted 
+  RESP:bilateral chest rise , no crackles ,no features of RD
+  CVS: strong peripheral pulse , mild pallor conjunctivor , s1 s2 audible ,warm extremities 
+  MSK:wasted , cachectic 
+  GUS:decreament of urination habit
+  
+Chest CT: 3/11
+ - descending thoracic aortic abutment without definite invasion
+  - No pulmonary or solid visceral metastases. Severe cancer-associated cachexia.
+
+Abdomen CT:3/11
+-Locally advanced ulcerated gastroesophageal junction carcinoma with gastric cardia/fundal involvement and transmural extension with serosal/visceral peritoneum invasion,
+-Extensive bulky necrotic metastatic lymphadenopathy involving regional and distant retroperitoneal nodal stations, with encasement of major abdominal vessels.
+Stage: cT4a, cN3, cM1 — Stage IVB.
+
+
+recent Labs control : 24th/11/ 2026
+
+Urea:12.2 Creat:66.8
+na 143 k 3.9 
+
+hb 11.2  plt200 wbc 6.76
+
+CONTROL labs normal u and es 
+
+Plan:
+----
+feeding:
+iv fluid 1000ml NS/RL + d5% 100ml/24hrs  
+
+pain:
+IV paracetamol 1g TDS
+
+Feeding:
+clear liquids and juice and progress to semi liquid diet
+in upright position for 3 hours after meals
+
+esophagitis: 
+fluconazole 100 mg od 14/7
+
+Close Vitals and glycemia monitoring</div></section>
+<section id="w3-bed19" data-bed="19"><h2>Bed 19</h2><div class="n">MEDICAL NOTE DR OSEE RESIDENT AIME KAGINA AND TEAM 
+
+
+44 y old male pt admitted with postprandial vomiting and weight loss 
+
+<mark>DX
+-Gastric Adenocarcinoma(poorly differentiated)/signet Ring Cell Carcinoma</mark> 
+
+s: vomiting, dysphagia to solid 
+
+O/
+cachectic , asthenic
+no features of RD, colored conjunctiva  
+s1 and s2 audible 
+
+EGD:
+ -Mucosal circumferential  thickening( mucosal elevation with folds) involving distal antrum and peripyloric causing partial GOO looks like linitis plastica
+ -Pangastritis
+ -Esophagitis LA grade C
+
+CHEST CT SCAN 24/11: 
+Multiple diffuse micronodules in a tree in budd pattern, suggestive of active pulmonary infectious process. R/O pulmonary TB.
+Antropyloric gastric tumor causing GOO.
+
+CT ABDOMEN SCAN 18/11: 
+The features are suggestive of confirmed distal gastric/ atropyloric tumor causing GOO, T2N1Mx
+
+Labs 24/11/2026 :
+hb 10 plt 135   urea 3.4  creat 61.4  na 137 k 3.7 Mg 0.58
+
+LABS on 29th /11/2026
+urea :2.8 creat 56.3 na 138 k 3.4 , albumin 20 , wbc 5.79 hb 10.1 plt 178
+
+<mark>impression: gastric adk with GOO</mark>
+
+PLAN:
+- KEEP IV FLUID RL /ns 1L+ D5% 100ml /24HRS
+- Keep omeprazole iv 40mg od
+- general surgery review for feeding jujenostomy
+- MONITOR VITAL SIGNS</div></section>
+<section id="w3-bed20" data-bed="20"><h2>Bed 20</h2><div class="n">MEDICAL NOTE DR MARCELLIN RESIDENT AND TEAM
+
+35, M, known with DM- on insulinotherapy since 1 month, 
+
+now with 1 month hx of generalized body weakness,decreased appetite, muscles pain worse on both thighs- 
+
+
+p/e revealed asthenia, regular tachycardia,  abnormally raised bp, dehydration and muscles tenterness on both thighs.
+
+normal kfts and electrolyte , normal fbc , no ketones , neg malaria 
+
+ABD U/S: Mild bilateral medial thigh subcutaneous soft tissue edema.
+No evidence of deep venous thrombosis (DVT)
+
+labs : ck: 2446 elevated crp 72.9 esr 80 elevated   tsh : 2.89 normal
+
+
+<mark>DD:
+- Uncontrolled DM</mark>
+
+
+Plan: 
+
+IV FLUID NS 1.5L /24HRS 
+
+NPH insulin22-0-16 
+RI: 10-10-10 iu 
+
+IM DICLOFENAC IM 75MG BID 1/7
+levonox s/c 40mg od</div></section>
+<section id="w3-bed21" data-bed="21"><h2>Bed 21</h2><div class="n">IM NOTE DR Marcellin RESIDENT AIME Kagina and team
+
+34 Years old male patient 
+admitted on 25/11/2026. due to  gingival swelling , Hemoptysis and blood nasal discharge which started 2 week ago associated with cough,, fever, dizziness, fatigue and loss of appetite.
+
+ros: he report weight loss (10 kg in 3 week), night sweat, sore throat and dysphagia. 
+
+problem list 
+
+leucocytosis , bicytopenia with fever and swollen tongue 
+
+PE: 
+
+- General: Clinical stable, No Jaundice, No cyanosis, No clubbing, no lymphadenopathy, no oedema, No dhydration.
+- CNS: alert and conscious GSC: 15/15
+- ENT: Swollen and tender chin, enlarged tangue, no neck mass, no lymphadenopathy
+-RS: Billateral lower lung diminished sound and crackles more on left.
+- CVS: tarchcardic, S1 and S2 are normal without added sound.
+-GIT: No asterixis or flapping tremor, No abdominal distension, bowel sound are normal, no ascites and no parpable organomegaly.
+-GUS; no Catheter insertion, No flank pain, and no Bladder tenderness.
+-MSK; no leg swelling and no joint swelling.
+
+LAB: urea:2.1, crea; 84.3, 
+
+Na:139, K:4.2, SAT: 57, ALAT:139, 
+
+D-dimer: 504, HBA1C:6.3, WBC: 32.55, RBC: 3.06, Hb:10.2, neutrophile: 18.8, lymphocyte: 37.2,  
+
+INR: 1.25, Gene x pert: MTB-RIF negative, H-pyrol: negative, Malaria: negative, C-react: 104 reticulocyte : 0.3 
+
+ANC: 6110
+
+control labs 28th /11/2026 : wbc 33.26 hb 7.9 plt 23
+
+labs on 2nd /11/2026
+hypokalemia: 3, hb:8.3   wbc : 45.65 plt 24
+
+<mark>DDX: 
+        -Hematological Malignancy (AML)
+        - NEUTROPENIC ENTEROCOLITIS
+        - leukemic tissue inflitration/ tongue</mark> 
+       
+PLAN: 
+      
+      1.infection :
+        ceftraixone iv 1g bid  CHANGED TO empirical meropenem iv 1g tid 7/7 
+
+       2.fever:
+       IV Paracetamol 1g TID/prn
+
+        diarrhea : iv fluid 1000ml ns + d5% 100ml /24hrs 
+
+        hypokalemia: kcl  40meq iv in 500ml NS /24HRS 
+        
+       investigation to be done : 
+       flow cytometry 
+
+       3.monitor vital sign , glycemia
+       
+       4.educated on ongoing management and probable diagnsosis(aml)</div></section>
+<section id="w3-bed22" data-bed="22"><h2>Bed 22</h2><div class="n">IM NOTE DR MARCELLIN RESIDENT AIME AND TEAM 
+
+57 years old male patient with 
+
+HTN for 5 years  and new diagnosed DMT2 HBA1C 7%
+
+Admitted due to severe hiccups which started 1 week ago associated with immediate post prandial vomiting  epigastric chest pain and dysphagia.  No relieving and exacerbating factor.
+
+ROS: no abdominal pain ,no diarrhea,no hematemesis ,no melena 
+        No, fever, no night sweat, no weight loss, No headache ,no dysuria ,no olguria, 
+
+PMH: HTN for 5 years 
+MHX: No use of NSAIDS
+SHX: alcohol and smoking
+
+
+PE:  
+General: No Joundice, no anemia, no clubbing, no cyanosis, no oedema, no lymphadenopathy, no dhydration.
+CNS: Alert and Calm
+ENT: no neck mass, and no swollen throat
+R/S: lung are clear
+CVS: S1 and S2 are normal with no added sound
+GIT: no abdominal distention, no ascites, bowel sound normal, abdominal tenderness at umbilicus
+GUS: No bladder tenderness, no flank pain
+MSK: No leg swelling
+
+LABS: urea: 6.1, creat: 117.2, Na: 112, K:2.2, Cl: 69,  ASAT:71, ALAT:144, Alb:42  
+
+WBC:12.89, RBC:5.33 CRP:118.5
+
+Ran Glucose:10.82,  HBA1C:7.4 , elevated 
+
+control k 3.9
+
+<mark>DDX: -dyspepsia syndrome , GERD?? r/o PUD 
+         -htn and newly dm hba1c 7.4%</mark>
+       
+
+PLAN:
+
+do heart assessment : heart ultrasound requested 
+
+1. epigastric pain and hiccup:   
+   -   IV Isomeprazole 40 mg OD 5/7
+ 2.-metoclopramide iv 5mg tid 5/7
+
+  3. -galvus metf 50/500mg po bid 30/7
+       dapagliflozin po 10mg od 
+
+  4.- Amlozaar po 5/50mg od 30/7
+
+   5. - monitor bp hr spo2 temp glycemia on chart
+
+   6. - monitor glycemia pre meal morning and evening (140-180)
+
+   7gastroenterology review</div></section>
+<section id="w3-bed23" data-bed="23"><h2>Bed 23</h2><div class="n">NEPHRO NOTES: DR OSWALD AND TEAM
+
+
+26years old female known with ESRD on chronic hemodialysis and HTN 
+consulted for Consulted for shortness of breath , associated with dry cough with hx of hemoptysis, and palpitations  for 1 day, and denied fever.
+
+<mark>DDX:
+Pulmonary Edema
+R/O HAP vs CAP R/O EI
+ANEMIA ON CKD??</mark>
+
+O/
+S/ Alert and stable on oxygenotherapy
+mild Pale conjunctivor  , GCS 15/15, No focal deficit 
+s1 and s2 audible, no added sounds, decreased breath sounds at the lung base, with right lung crackles, no limb edema
+
+current labs: -U/Es: Urea:12.5 creat:701 na:139 k:6.0 ca:2.05
+                    - Hb:9.2 MCV: 85
+                    -D dimers: 1055
+CXR: Extensive left sided opacity
+
+<mark>Impression: Pulmonary Edema  last HD session yesterday 
+                  Anemia of CKD</mark>
+
+
+Plan: 
+try to wean off oxygen spo2&gt;90% 
+keep 
+   -paracetamol 1g iv tds 5/7
+   -nifedipine 20mg po bid 
+   -carvidilol 25mg po od
+   -losartan 50mg po od 
+MONITOR vital signs
+
+HD TODAY: UF 2L, DURATION 4H, QB/QD 250/500, HEPARIN INFUSION PER PROTOCAL</div></section>
+<section id="w3-bed24" data-bed="24"><h2>Bed 24</h2><div class="n">MEDICAL NOTE DR Marcellin  RESIDENT AIME AND TEAM 
+
+64 y old f pt admitted with 
+
+Progressive Onset of SOB-E, Anasarca associated with Pleurtic chest pain
+
+Known DM for the past 5years, recent a1c: 8.2% , Has been amputated for Rt Big toe due to Diabetes related Foot disease, procedure done 1month ago
+
+Recently has been given Plenty IVF when was hospitalized for that foot ulcer then Started do develop anasarca
+
+Reports an associated orthopnea, PND and Oliguria
+
+There is an associated increase weight gain
+
+Has been taking PO Lasix 80mg bd with no response
+
+issue: abdominal swelling and hypoxic on room air 
+
+P/E:
+awake and gcs 15/15 
+Anasarca with Raised JVP
+Bilateral reduced breath sounds with Basal crackles
+Non pitting pedal edema
+Infected foul smelling wound on the rt foot
+
+
+INVESTIGATION 
+
+HEART U/S:
+-Moderate Pulmonary Hypertension
+-Moderate Pericardial Effusion
+-Mild Concentric LV Hypertrophy
+-Grade 1 Diastolic Dysfunction
+-Normal LV Systolic Function
+-Normal Valve Morphology and Function
+-EF: 60%
+
+-NTpro BNP:264.7, normal U and Es
+
+ABDOMINAL U/S : 
+-preserved corticomedullary differentiation.
+-Right kidney: (9.62 x 4.40) cm, approximately
+-Left kidney: (10.64 X 4.90) cm, approximately.
+
+
+LABS: WOUND SWAB : PROTEUS SP. SENSITIVE TO IMIPENEM
+
+24hrs proteinuria: 1867 mg/l  MICROALBUMINURIA :902,   C3 , C4 normal 
+
+urea : 10.4 creat 127.2 k 3.9 albumin 24   hb 10.2  plt 248
+
+<mark>DDX
+
+- DIABETIC KIDNEY DX??
+-R Diabetes Related Foot Ulcer disease 
+-Newly Diagnosed HTN
+- r/o PE vs parapneumonic effusion????</mark>
+
+PLAN : 
+
+1 hypoxia : 
+monitor spo2&gt;90%
+
+3 fluid overload :
+IV Lasix 80mg td 
+monitor Urine Out put 0.5-1ml/kg/h
+daily weight: target 1kg/day
+
+4 . Infection: diabetic foot:
+meropenem iv 1g tid D7
+
+5 htn
+Losartan 50mg od and atorvastatin tab 20mg od
+amlodipine po 5mg od 
+
+6 DM
+-Monitor Glycemia every 6hrs
+-long acting Lemir s/c   14iu at 20h00 evening
+-insulin rapid s/c 6-6-6 IU
+-metformin po 500mg bid 
+-dapzin po 10mg od
+
+-glycemia : 140-180mg/dl  , not below 70mg/dl 
+
+
+-constipation and bloating and pain :
+DOM R 30/20mg  1tab od 7/7
+lactulose po 15ml tid 3/7
+micolaxy Po 1 app TID
+buscopan iv 20mg tid 1/7
+
+KEEP s/c Lovenox 40mg od</div></section>
+</div>
+<div id="ward4" class="ward">
+<section id="w4-bed1" data-bed="1"><h2>Bed 1</h2><div class="n">IM NOTE BY DR LEOPOLD AND TEAM
+---------------------------------------- 
+
+55years old male  patient  known with RVD 
+
+came with Progressive fevers and prostrations over 3 weeks
+Intermittent nausea and vomiting over the course 
+Left chest discomfort and cough
+Symptoms became worse with profound weakness and repetitive vomiting and chest discomfort
+
+Pleural Tap done Last week removed 600mls 
+
+S:no new complaint to day 
+
+O: Weak, Alert, GCS=15/15  
+BP 98/63 HR 70 T 36.6 RR 20 SPO2 95% on RA 
+decrease air entry on left side WITH MILD BILATERAL CRACKES   No conjuctiva pallor , no lower limb edema 
+s1 s2 are audible no added sound 
+
+
+CHEST X  RAY DONEBILATERAL PLEURAL EFFUSION  MORE EFFUSION ON LEFT SIDE , WITH CONSOLIDATION 
+HEART U/S DONE : Nondilated cardiac chambers with mildly reduced LV systolic function
+Likely Afib
+
+Labs 20/11 Pleural  fluid : Hypercellular smears show numerous reactive mesothelial cells and mixed inflammatory cells. CC: Negative for malignant cells
+ Pleural GeneXpert=Negative
+
+Labs24/11 : Urea=4.5 creat=106  Na=135 K=4.4 Mg=0.66 Ca=2.18 Alb=37 Tot bil=10.1 D.Bil=6.4 
+ASAT=174 ALAT=215 GGT=215 Uric acid=0.28 TSH=2.719 T4=0.58
+WBC=4.47 HB=13.3 PLT=468  Neut=4.64 Lymph=0.87 CRP=61 ESR=20
+
+current labs 30/11: Gene expert: negative, MODIFIED GIEMSA: 88GB/mm3(13% Lympho, 87% PMN), Gram-stain: negative
+
+Labs 1/12: ASAT=23 ALAT=39
+
+<mark>DDX :PTB VS  PARAPNEUMONIC EFFUSION VS PJP 
+         HEART FAILURE </mark>
+
+CT ANGIO SUGGEST TB PERCARDITIS ? 
+
+Bronchoscopy 30/11: shows an intra-luminal mass and there is blackish mucosa in the left upper lobe.
+
+PLAN :
+ 1 .Keep  
+  PO OMEPRAZOLE 20MG BID 
+stop  IV ONDENSETRON 4MG BID PRN 
+  keep SC Levonox 40mg  OD
+  KEEP ALDACTONE 25MG PO OD
+
+2. DISCHARGE AFTER CLEARING INSURANCE PAYMENT ISSUES (MINUBUMWE)
+3. MONITOR VITALS</div></section>
+<section id="w4-bed2" data-bed="2"><h2>Bed 2</h2><div class="n">IM NOTE BY DR LEOPOLD AND TEAM
+--------------------------------------------
+54 years old Female with no known chronic condition who presented with 5 month history of chronic abdominal pain( RUQ ,EPIGASTRIC) , associated with  nausea, vomiting, yellowish of sclera and Constipation and about 20kg weight loss and intermittent fever.
+
+now admitted for:   <mark>#suspicion of pancreatic malignancy  
+                            #gastric malignancy
+                            #obstructive jaundice
+                           #gastritis</mark>
+S/: Abdominal distension and non bilious vomiting , 
+ 
+
+O/: alert, sclera jaundice, cachectic, GCS=15/15
+
+ BP 107/68 HR 99 T 36.6 RR 18 SPO2 94% ON RA
+
+GIT:  Abdominal guarding-tenderness, suprapubic tenderness , left supraclavicular lymph nodes, distended Abdomen, shifting dullness, NO organomegaly,  normal bowel sounds
+
+RESP: not in RD, bilateral chest rising, resonant sound, vesicular breath sounds
+
+CVS: warm extremities, strong and regular peripheral pulses bilaterally, s1&amp;s2 audible with no added sounds.
+
+Other System are unremarkable
+
+LABS:
+ IMAGING: recently underwent CT scan of neck and thorax with iv contrast at mediheal
+found left supraclavicular lymph nodes, likely metastatic; hypodense pancreatic lesion with retroperitoneal lymphadenopathy-likely pancreatic malignancy.
+
+A 4.6 cm pancreatic neck/body lesion, pancreatic malignancy.
+A gastric lesser curvature/antrum focal wall thickening/lesion suggestive of gastric malignancy.
+Multiple peripancreatic, perigastric and para-aortic suspicious lymph nodes.
+
+DONE EGD ON 18/11//26; REVEALED #gastric antral ulcer likely malginancy
+                                                       #erythematous gastritis
+   
+LABS 25/11: Urea=1.7 Creat=45.9 Na=36 K=3.1 Mg=0.65
+cl=106 Ca=2.05 ASAT=235 ALAT=55 GGT=1801
+WBC=6.42 HB=9.7  PLT=236 Neut=4.49 Lymp=1.26CRP=13.4 
+
+ Labs 27/11: Na=137  K=3.6 Mg=0.65 Cl=108 Ca=2.07
+
+CT SCAN 20/11:
+
+Bony lytic lesion occupying the sternum with cortical breach, adjacent soft tissue involvement and bilateral 1st costo-chondral joint extension associated to Multiple, enlarged and coalescent lymph nodes with (+) floating aorta and sandwhich signs 
+-  suggestive of distant and/or locoregional metastatic lymph nodes and bony metastasis secondary to uncertain etiology
+
+<mark>Ddx: -primary sternal lytic bony lesion with distant and/or locoregional metastatic lymph nodes
+       -PTB sequelae</mark>
+
+Labs 20/11: urea=1.8 creat=35.1 na=136 k=3.6 cl=106 
+                 Hb=9 WBC=5.37 PLT=187 Neut=3.67 Lym=1.15
+
+
+
+ PLAN: 
+====
+
+1.COUNTER REFER TO MASAKA DH (wait for the bed )
+2.Give Esophag-D tab bid 30/7
+
+Keep SC Levonox 40mg OD
+keep iv omeprazole 40 mg BD ( D13)
+stop Ondansetron  8mg IV tid
+keep NUTRICOMP 200ML PO OD  
+keep s/c morphine 5mg PRN
+keep lactulose sp 15mls tid 
+
+3.keep Follow up anathopath Results : if results come Patient Will be informed
+3.Keep GI FOLLOW UP after 1 month</div></section>
+<section id="w4-bed3" data-bed="3"><h2>Bed 3</h2><div class="n">IM NOTE BY DR LEOPOLD AND TEAM
+------------------------------------------
+
+31 Y M Patient with history of working in mining of Gold, with CT scan done showed severe bilateral lungs fibrosis and lungs detachment with pneumothorax (Stable).
+He reports cough and difficulty in breathing.
+A chest tube was inserted on the left side
+
+S/ No new issue
+
+O/ Alert, GCS=15/15, No focal neurological deficit
+BP 128/85 HR 86 T 36.6 RR 20 SPO2 98% On 8L of O2 With facial mask with reservoir
+ Patient on O2, with area of reduced breath sounds on the bases and crepitations.
+
+Investigation done
+--------------------
+Biological tests: No significant positive findings
+HIV Negative
+
+Chest CT scan
+------------------
+Presence of pneumothorax, with fibrosed lungs bilaterally (features of pneumoconiosis)
+
+<mark>DX:
+Severe post pneumoconiosis with lungs fibrosis and pneumothorax due to lung detachment.</mark>
+
+Plan: 
+-----
+1.keep 02 therapy 4l/min
+2.Consider chest tube removal (to discussed with thoracic surgeon)
+4.Consider counter-referral to nearest DH as the disease is advanced and cure treatment</div></section>
+<section id="w4-bed4" data-bed="4"><h2>Bed 4</h2><div class="n">IM NOTE BY DR LEOPOLD AND TEAM
+=============================
+
+
+46YO, F
+DM-A1C=10.5%
+NEW HTN
+
+PRESENTED FOR 1MONTH OF ANASARCA WORSEN 2 WEEKS AGO
+ASSOCIATED BY EXERTIONAL DYSPNES
+YELLOWISH LIKE URINE
+NO HEMATURIA
+
+TODAY: ALERT, BP=209/97, WITH WIDE PULSE PRESSURE
+HR=78, T=36.6, SPO2=95% AT RA
+FACIAL EDEMA, 
+CLEAR LUNGS, NORMAL HEART SOUND, 
+MODERATE DISTENDED ABDOMEN, FATTY
+MILD PEDAL EDEMA
+
+LABS: URINALYSIS: PROTEINURIA 2+, PENDING SEDIMENTS, 
+CR=115.5( NO KNOWN BASELINE)
+UREA=7.1, K=4.2, ALB=31, HB=13, WBC=4.8, PLT=278
+
+abd u/s Features are of normal ultrasound scan.
+
+
+
+
+<mark>IMPRESSION: R/O NEPHROTIC SD VS NEPHRITIC SD, DKD, HTNSIVE NEPHROPATHY, RIGHT HF, UNCONTROLLED DM, NEW HTN</mark>
+
+PLAN:
+
+1.do chest x ray 
+2.DO CARDIAC ASSESSMENT
+
+3.
+-INSULIN LEVEMIR 16IU AT 9PM 
+-INSULIN RAPIDE 10--10--10 PREMEALS 
+-NIFEDIPINE 40MG BD 
+-LOSARTAN 100MG OD 
+-METHYLDOPA 250MG TDS 
+-IV LASIX 60MG BD 
+-SC LOVENOX 40MG OD 
+-paracetamol 1g iv tid
+-DO 24HOURS PROTEINURIA 
+
+4.MONITOR GLYCEMIA FASTING AND 2HOURS POSTPRANDIAL
+
+5.KEEP NEPHROLOGY AND ENDOCRINOLOFY FOLLOWUP
+
+6.MONITOR DAILY WEIGHT AND URINE OUTPUT</div></section>
+<section id="w4-bed5" data-bed="5"><h2>Bed 5</h2><div class="n"> IM NOTE , DR LEOPORD  AND TEAM
+-------------------------------------------
+
+76 M DOA 11 for 
+<mark># Sepsis- CAP RESOLVED 
+            - UTI with E. Coli TREATED 
+
+# Infected bed sores IV 
+#MILD Hyponatremia
+# Severe Malnutrition
+On background of Prostate Ca ??</mark>
+
+S: NO NEW ISSUE only body weakness
+
+O: Chronically Ill looking
+BP 99/ 78   HR 97 RR 22 T36,5   Sat 96% on 1L/ MIN nasal cannula
+- Mild conjunctival conj pallor, dry buccal mucosa
+- Scattered black tissues in the oral cavity ( hard palate, tongue and pharynx) but improving 
+
+Systems: GCS E4 V3 M5 10/15
+- Symmetric chest rise, decreased breath sounds at the base of both lungs
+- Warm extremities, regular pulses, S1- S2 without added sounds
+- Fed via NGT, abdomen: not distended, soft, no tenderness, present bowel sounds
+- Foley in situ, concentrated urine in the bag (~ 100 cc)
+- Lower limbs pitting edema on of both LLs and ULs, grade I pressure sore on both heels.
+Both greater trochanters pressure sores IV.
+
+
+Urinalysis- E.coli sensitive to Meropenem RECEIVED 
+current labs hb 7,9 WBC 10  ,with hypoalbiminuria 16 , n 77 
+
+CURRENT LABS ON 19 /11/2026 HB 7.9 
+CRP=119.2
+
+current labs 
+
+<mark>Assessment: 
+*  bed sores on the heels which is infected , swab confirmed gram negative bacilli , antibio proteus species sensitive on cipro , imipenem pep tazo
+* Persistant mild Hyponatremia
+* Necrotising Oral thrushes </mark>
+
+
+
+Plan:
+
+1. General surgeon review for debridement Today (decide no need of debridement keep dressing as recommendation)
+
+2.KEEP  wound dressing ONCE daily
+- Pressure sores daily cleaning and dressing.
+
+3.wean  on O2 via   IF BELOW 88 PUT ON OXYGENOTHERAPY 1L BY NASAL 
+
+4.OMFS review meanwhile mouth care 3x/ d with NS and rexedine mouth wash.
+
+5. Regular position change.
+
+6. KEEP 
+-keep nutricom   1bottle od 10/7 
+- keep  sc levonox 40mg BID 
+-iv paracetamol 1g tid prn
+-Morphine sc 5mg before dressing 
+-Omeprazole 20mg PO BID
+
+7. Keep physiotherapy chest and motor 
+
+8.Educate patient and family</div></section>
+<section id="w4-bed6" data-bed="6"><h2>Bed 6</h2><div class="n">IM NOTE DR LEOPOLD AND TEAM 
+======================
+
+19 years old M patient with progressive onset of significant weight loss that was associated with Drenching night sweats and Fever, 1month ago started to develop Abdominal distension and an associated waterly diarrhea and extreme fatigue
+
+Denies any Vomiting, cough, any headache, any confusional changes or back pain
+
+No prior hx of transfusion
+
+Has been hospitalized in Kabgayi DH, and underwent abd Imaging that indicated Deep seated LNs with multifocal splenic lesions and referred here for further work up
+
+No known drug exposure, no known chronic disease, no familial illness reported
+
+S;  NO NEW COMPLAINT TO DAY still abdominal fullness 
+
+O; stable but weak, GCS=15/15
+
+vitals: BP:94/66  HR:95 T:36.5, RR:18, SPO2:96 ON RA
+large supraclavicular lymph node  
+s1 s2 are audible , no added sounds
+abdomen is soft non tender , distended with shifting dullness
+
+LABS DONE ON 24/11/2026: NA:120, K:4.6, MG:0.36, CL:100, CA:1.65,ALBU:11, WBC:8.9, RBC:3.4, 
+HG:9.8, MCV:81.3, PLTLS:224,
+
+STOOL ANALYSIS is negatine with genexpert negative 
+perneal fluid analysis , with lymphocytic predominancy , genexpert negative 
+
+CT CHEST AND ABDOMEN Showed Extensive cervical, mediastinal, retroperitoneal and mesenteric lymphadenopathy with multiple splenic hypodense lesions,  moderate-to-severe ascites and bilateral pleural effusions, suggestive with disseminated tuberculosis with probable peritoneal involvement.  
+
+PBF 26/11:
+Normocytic anemia
+Recommendation: correlate with clinical findings
+
+
+Labs2/12: Na=125 K=3.6 CL=105
+
+<mark>Ddx- Classic Hodgkin lymphoma (CHL).
+        malnutition
+
+  BIOPSY result Classic Hodgkin lymphoma (CHL).</mark>
+
+plan:  
+===
+do fbc , electrolyte , urea crea , alat asat , albumine 
+       1.KEEP  :
+                     -PO OMEPRAZOLE 20MG BID 
+                    - S/C levonox 40mg od  
+             GIVE 1L NS IN 24HRS
+                      -
+                       
+      
+        4. NUTRITIONIST REVIEW
+        5. MONITOR VITAL SIGNS</div></section>
+<section id="w4-bed7" data-bed="7"><h2>Bed 7</h2><div class="n">IM Note DR Leopold AND TEAM
+------------------------------------
+65 Y F Known with T2DM And Pulmonary HTN and History of Appendectomy admitted for dewatering 
+
+Followed In Pulmonology for severe pulmonary hypertension, HTN, diabetes Mellitus and JAK2 positive she was recently hospitalized and reports mild improvement on current ongoing treatment.
+Her recent renal function assessment was in favor of CKD.
+She is on home oxygen and she saturates on 95%.
+Last Cardiac assessment was in favor
+
+
+S/No new issue to day STILL HAS BODY SWELLING  HAD ABDOMINAL PAIN 
+
+O/Alert, weak , No focal neurological deficit GCS=15/15
+BP 115/63 HR 65 RR 18 SPO2 91 ON 3L Nasal Canula 
+
+ RS: Generalized body swelling, left limb being larger than right limb
+Bilateral crepitations on lungs examinatION
+
+Labs 15/11/2026: urea=15.1 Creat=261.2 Na=132 K=4.9 TSH=0.554 Free T4=1.34 BNP=417.6 WBC=16.68 HB=11.7 PLT=760 Neut=14.6 Lymph=0.61 CRP=49.2
+
+Labs26/11: CRP 44.5 ESR 3 PROCALC=0.06
+
+Urinalysis: Gram neg bacilli
+Klebsiella sensitive to ceftriaxone, ciprofloxacin
+
+abd u/s show Hepatic steatosis (Grade I).
+LABS 1/12: Na=139 K=4.3 CL=102 CA=2.11 
+
+No evidence of corticomedullary kidney disease.
+
+<mark>R/O CAP /SEPSIS 
+    CKD 
+fatty liver </mark>
+
+PLAN:
+do urinalysis ,fbc 
+1.
+KEEP IV LASIX 40MG TID
+ceftriaxone 1g bid(ON DAY6) Tomorrow will be last day
+ PARACETAMOL 1G TID
+
+2.KEEP :
+DAMICRON 80MG PO OD
+NIFEDIPINE 20MG PO BID
+ATORVASTATIN 20MG PO OD
+ATENOLOL 500MG PO OD
+SILDENAFIL 50MG PO OD
+METHYL DOPA 500MG BID
+RIVAROXABAN 10MG OD.
+ESOMEPRAZOLE 40MG PO OD
+
+3.KEEP PULMONOLOGY FOLLOWUP 
+4.MONITOR VITAL SIGNS, ESPECIALLY GYCEMIA 
+5.MONITOR URINE OUTPUT</div></section>
+<section id="w4-bed8" data-bed="8"><h2>Bed 8</h2><div class="n">IM NOTES BY DR.LEOPOLD AND TEAM 
+==========================
+An 85-year-old female patient on B/G of HTN on 11/11/2026 went to KFH with complaints of epigastric pain. On arrival, she developed left hemiplegia , and a CT scan revealed right MCA thrombosis with an intraluminal filling defect and subsequent subacute cerebral infarction .  3 days ago she developed sudden acute-onset SOB, precordial chest pain without radiation, dry cough, associated with severe headache, no convulsions, epigastric pain, no stool  for 10 days, passing gas, passing urine with normal color. on DO5 for:
+
+<mark>DDX:
+ischemic stroke 
+   - COMFIRMED PE </mark>
+
+        
+
+S/ knee slelling 
+
+O/ ill looking
+VITALS: BP:130/75, HR:75, T:37, RR:18 SPO2:95% ON 3L/min Nasal cannula
+JACCOLD: No jaundice, No signs of Anemia, No signs of cyanosis
+ CNS: Alert, GCS 15/15,, oriented to personal, time, place, and situation, PERRLA,Mild right mouth radiation, Normal muscle bulk, reduced tonicity on the left,  with motor 3/5 on the L  limbs  the right 5/5
+RS:Chest expands bilaterally, B/L crackles
+CVS:S1 and S2 are audible, no added sounds. Well colored conjunctiva
+GI: Soft abdomen, non-distended, non-tender, no palpable organomegaly
+
+Labs done on 26/11/2026:
+UREA:5.4, CREAT:64,  K:5.1, D-DIMER:933, WBC: 8.1, Neutro:8.42 RBC:4.9, Hg:12.3, MCV:87.5, PLaTLTS:
+
+CT ANGIO DONE : Bilateral pulmonary thromboembolic diseases (PTED) in right middle &amp; lower and left lower pulmonary arteries extending into their respective segmental &amp; subsegmental branches with features of pulmonary hypertension
+Small pericardial effusion
+Bilateral pleural effusions with adjacent lung passive atelectasis/consolidations. Superimposed infective process can not be ruled out
+
+Heart ECHO: normal echocardiography 
+Knee X-ray: show Bilateral osteoarthritis
+PLAN 
+
+GIVE 
+       - PO Omeprazole 20mg BID
+       - PO Diclofenac 50mg BID
+
+Give S/C levonox 80 mg BD
+KEEP  Duphalac 15 mls TDS PRN 
+keep PO LEVONOX 80MG SC OD
+Keep PO Aspirin 100mg OD
+Keep PO Amlozaar 1 tab OD
+Keep PO Esomeprazole 40 mg OD
+Keep physiotherapy</div></section>
+<section id="w4-bed9" data-bed="9"><h2>Bed 9</h2><div class="n">im note , DR LEOPORD AND TEAM 
+
+48-year-old female, known case of gastric adenocarcinoma, with reported good response to chemotherapy in July, admitted with projectile vomiting.
+<mark>Working diagnoses
+1.	Gastric adenocarcinoma.
+2.	Massive ascites.
+4.	Linitis plastica.
+5.	Colonic stricturing lesions.
+6.	Suspected Crohn’s disease versus intestinal TB versus chemotherapy-induced colitis.
+7.	Mild right pleural effusion.</mark>
+Subjective (S)
+- Difficulty breathing.mild pain 
+Objective (O)
+•	Clinically stable on oxygen via nasal cannula.
+•	Alert, no respiratory distress.
+•	Bilateral chest expansion symmetrical.
+•	Reduced air entry at both lower lung regions.
+•	Cachectic.
+•	Abdomen soft, distended, non-tender, with massive ascites and shifting dullness.
+Investigations
+•	Peritoneal fluid analysis: Negative; no bacterial growth.
+•	Chest CT: No evidence of pleuropulmonary metastasis; right apical calcified nodule with surrounding fat, likely hamartoma; mild right pleural effusion.
+•	Abdominal CT: No evidence of tumor recurrence; focal ascending colon thickening suggestive of colitis, although neoplastic process cannot be excluded; massive ascites.
+•	EGD: Esophageal stricture and linitis plastica.
+•	Colonoscopy:
+o	Stricturing lesion at 50 cm from anal verge.
+o	Stricturing lesion in sigmoid colon.
+o	Rectal mucosal edema and loss of vascular pattern extending 10 cm from the anus.
+o	Normal intervening mucosa.
+•	MTB testing: Negative.
+Assessment
+•	Gastric adenocarcinoma with previous chemotherapy.
+•	Massive ascites.
+•	Esophageal stricture and linitis plastica.
+•	Multiple colonic stricturing lesions.
+•	Suspected Crohn’s disease versus intestinal TB versus chemotherapy-induced colitis.
+•	Rule out secondary colonic malignancy.
+•	Mild right pleural effusion.
+Plan
+0. MORPHINE 5MG SC PRN 
+0. LACTULOSE 15ML SYP BID 
+1.	Continue SC Lovenox 40 mg OD.
+2.	Continue IV esomeprazole 40 mg BD.
+3.	Continue IV normal saline 1.5 L.
+4.	Continue IV ondansetron 8 mg BD.
+5.	Monitor respiratory status and oxygen requirement.
+6.	Follow up histopathology from colonic biopsies.</div></section>
+<section id="w4-bed10" data-bed="10"><h2>Bed 10</h2><div class="n">ENDOCRINOLOGIST NOTE DR BOSCO, DR BEATHE, DR JEAN PAUL
+-----------------------------------------------------------------------------
+56years has general body weakness 
+hiccup, anorexia and epigastric pain .
+
+FAMILY HX OF DM
+
+HPI; symptoms started 3 weeks ago with Febrile symptoms where  he was diagnosed to have malaria treated with coartem then iv Artesunate at private clinic, improved and discharged arriving at home he kept Having GIT upset including hiccup, heartburn, anorexia, abd bloating/distension, and N/V episodes.
+ROS: report W/L, cough, difficult in breath, low grade fever
+
+PMH: NEWLY Diagnosed DM2 2weeks ago was on metformin 500mg bid 
+        and glibenclamide 5mg od
+HTN ON AMYLODIPINE 
+
+ABD U/S: Liver: The liver measures 15.7cm with multile heterogenous ill-defined seen in segment V, VII,VIII with internal hypoechoic contents and peripheral color flow measuring about 8cmx4cm. Portal vein measures 1.4cm in diameter.
+Features suggestive of multiloculated hepatic abscess.
+
+CTA: Inflamatory changes in right lung, right pleural effusion, no pulmonary embolism 
+
+<mark>A/Liver abscesses 
+    Diabetes mellitus 
+    Hiccups from diaphragmatic irritation </mark>
+
+PLAN : 
+INSULINE RAPID 12-12-12 IU
+            INSULINE LANTE 30IU SOIR (LEVEMIR 22H)
+KEEP IV FLUID NS RL 1,5 L 24HRS 
+           KEEP IV CEFTRIAXONE 1G BID 
+           GIVE METRONIDAZOLE 500MG TID IV 
+           GIVE SC LEVONOX 40MG OD 
+           GIVE  iv METOCLOPRAMIDE 10MG TID 
+           Add chlorpromazine 25mg iv bd 
+           GIVE  iv omeprazolE 40mg od 
+           keep anti HTN drug / Nusar- 50 mg od / Amlodipine 5mg od 
+           CT abdomen multiphases
+           Wean from oxygen</div></section>
+<section id="w4-bed11" data-bed="11"><h2>Bed 11</h2><div class="n">IM notes consultant Dr LEOPARD and team
+=========================
+76 years old male patient known with RVD for 13 years and SPC in place due to the acute urinary retention for 3 years admitted due to Generalized body weakness, poor feeding, sLUTS (straining with pain, incomplete bladder emptying and dribbling.
+  found with an AUR, Urethral catheterisation failed, SPC was done.
+He is now being treated for Pneumonia.
+
+<mark>ddx
+R/O ATELECTASIS
+.R/O COPD vs PE vs ILD 
+• Urethral stricture with Bulbar urethro-cutaneous fistula</mark>
+
+
+S/ Hypoxic on RA otherwise stable
+O/ SpO2: 54% on RA
+Weak appearing, cachectic
+On Exam
+stable clinically,
+low flow oxygen by nasal prong
+not in distress 
+soft abdomen, not distended 
+Diverting SPC is still in place draining clear urine
+MsK=motor and sensory functions preserved
+
+*creat* trend has come in normal range now
+*105.9&gt;&gt;467.6&gt;&gt;303.5&gt;&gt;85.5*
+labs of 23/011/2026
+k :1.3,mg :0.25,na:156,cl-:130
+CUG result 
+
+
+Multiple strictures along anterior urethra
+bulbar urethra contrast extravasation
+• Urethral stricture with Bulbar urethro-cutaneous fistula
+
+
+<mark>Ass: 
+SUSPITION ATELECTASIS
+R/O COPD vs PE vs ILD </mark>
+
+Plan
+
+TRY TO Wean off O2 progressively if saturate bellow 90%
+plan to d/c after 24h with out O2 AND CAME BACK FOR CT RESULT</div></section>
+<section id="w4-bed12" data-bed="12"><h2>Bed 12</h2><div class="n">IM NOTE 
+=========================
+
+<mark>36yof
+esrd/htn
+admitted for pulmonary edema and bilateral pleural effusion
+CAP and improving</mark>
+S/no new issue off oxygen
+o/well looking
+vitals NORMAL 
+she is alert, waisted, 
+intact catheter for HD
+
+ LABS 19/11/2026: UREA=7.3, Creat: 335.6 HB=10.3 ,k:4
+ LABS 24/11/2026: HB:10.6, CRP:11.2, Procalcitonin:0.390, Na:132, K:4.8
+
+Chest Xray: Bilateral pleural effusion dominantly in right lung.
+
+<mark>A/improving</mark>
+Plan/
+ DO CHEST X RAY
+  1. KEEP:
+       -KEEP iv Lasix 80 mg IV BID 
+       
+       
+       -GIVE  Methyldopa to 500mg PO TID
+       -GIVE Nifedipine 60 mg PO BID
+        -KEEP  carvedilol 25MG BID  
+       - keep nephrology followup
+       - monitor closely bp 
+       
+2. monitor vitals sign ,
+3. fluid and salt restriction measures
+4 KEEP HD</div></section>
+<section id="w4-bed13" data-bed="13"><h2>Bed 13</h2><div class="n">IM  NOTE (  DR .  AMAN  , RESIDENT  DIDIER  )
+=============================================
+
+5YO   F with  
+2mo  h/o  of  progressive  abdominal  distension  ,  LL  swelling   
+sclera  jaundice  ,  body  itching  ,  no melena ,no  hematemesis   
+denied  other  chronic  liver  disease
+
+
+ISSUE /  dry  cough  and  dysnea ,  no  orthopnea,  no  PND
+
+bp 114/76	 pr120	t 36.6
+sclera  jaundice  ,   alert   
+no  lymph  node  
+clear  lungs  
+abdominal  distension  with  positive  shifting  dullness  
+b/l  limbs  edema  
+
+
+FBC  -  mild  leukocytosis  of  12 with  neutrophil  predominant  
+urea 1.8  creat  42  \
+direct  hyperbilirubuinemia  of    103
+ca125  of  456  ,  c19-9 =349  
+albumin of  23 gamma  GT of   of  988  
+
+ABDOMINAL  CT  SCAN  
+
+-portal hypertension secondary to liver cirrhosis with.
+-Massive abdominopelvic ascites.
+-hepatosplenomegaly, 
+-enlarged portal vein
+
+<mark>ass  -liver decompensated    cirrhosis/  ALD??? UNKOWN  SEROLOGY  OF  HEP  VIRUSES</mark>
+
+plan 
+1-keep  furosemide iv  40mg  bid  add  Aldactone  100mg  od  
+2.  do  ascitic  analysis  and  therapeutic 
+3 . do  sputum  analysis    
+4.  d  CRP</div></section>
+<section id="w4-bed14" data-bed="14"><h2>Bed 14</h2><div class="n">IM  NOTE  (  DR  AMAN  ,  RESIDENT  DIDIER  AND  TEAM  )  
+=======================================
+
+36yo  F  
+RVD on  HAART 
+<mark>admitted  for  heavy  menstrual  bleeding  (  severe  thrombocytopenia  ) </mark>
+Improved  after corticosteroid and  RHOGAM ---  from  5 to 73 
+
+<mark>h pylori  infection  on  clarithromycin  based  therapy  </mark>
+
+
+issues
+--------
+- labs  control  on  30.11.2026  
+plt  droped  to  16
+- Developed dysphagia and ulcerated oral thrush
+
+HEMAOLOGIST reccomended  rituximab  and  erythrombopag  challenge  but  the  patient  won t  afford  it 
+but  no  more   signs  of  active  bleeding
+BP  /	108/72	PR 84	 T36.1
+stable  
+
+
+PLAN
+- Transfuse with Plts 3 units
+- Give Nystatine 10 ml TID
+- CONTINUE ART
+- KEEP  PO PREDNISOLONE 40 MG OD FOR 2 WEEKS (ON D10) THEN TAPER 10MG /WEEKS TILL 6 WEEKS 
+- KEEP TRITHEURAPY (AMOXICILLIN PO 1G BID 14/7. CLARITHROMYCIN 500MG BID 14/7, PO OMEPRAZOLE 20MG BID 1/12 STARTED AT  23.11.026) 
+- KEEP HEMATOLOGIST FOLLOW UP
+-DO  HIV VIRAL  ROAD  
+-  DISCUSS  WITH  THE FAMMILY IF  HE  CAN  GET  MEAN  GET  MEAN  FOR  RITUXIMAB</div></section>
+<section id="w4-bed15" data-bed="15"><h2>Bed 15</h2><div class="n">IM  NOTE  ( DR  AMAN AND  TEAM  )
+========================
+
+60 Y O F, Day 23 POA, with a 5-year hx of HTN (on losartan -1 tab OD) &amp; Asthma, and bronchiectasis. Admitted for superimposed pneumonia on chronic lung disease 
+
+
+S: no new issue besides chronic hypoxia
+O: on nasal canulla
+
+p/e; 	BP =123/69	 PR =103	 T=37,  96% On nasal canulla  
+ 
+NO FEATURES OF RESPIRATORY DISTRESS, bilateral Lung crackles and wheezes with reduced breath sound on the right basal lung.
+Well perfused, normal heart sounds 
+
+Recent Labs (17/11/2026): WBC 4.84, Hb 14.3, Hct 47.2, Plt 163, Urea 4.1, Cr 49.4, Na 135, K 4.7, Mg 0.43, Cl 98, Ca 2.18, Alb 34, T.Bil 7.9, D.Bil 2.7, AST 26, ALT 19, GGT 20, ALP 99, RBS 8.72, CRP 11, ESR 3, T.Chol 5.68, HDL 1.13, LDL 3.85, TG 2.46.
+
+05/11/2026: Sputum GeneXpert MTB-RIF-, 12/11/2026: HIV 1&amp;2 Neg
+
+04/11/2026: Sputum Analysis: No bacteria seen, no growth.
+
+CTPA:  bilateral lungs: traction bronchiectasis with associated bronchial wall thickening, marked in the lower lobes, suggesting evolving pulmonary fibrosis 
+
+Doppler U/S OF LL: a. No evidence of deep venous thrombosis.
+  b. Mild reflux in the examined Left SFJ and SPJ.
+  c. Soft-tissue edema in lower leg , with no drainable collection.
+
+<mark>A/
+SUPERIMPOSED PNA ON BRONCHIECTASIS</mark>
+
+NB: SHE WAS EDUCATED ABOUT HOME O2 
+
+PLAN:
+- Keep Oxygen therapy with nasal canulla 5l/min and wean progressively target SPO2 of 88-92%
+- Keep Nebulisation with salbutamol 5mg in 5cc ns 6 hourly for today
+- keep seretide 2puff bid
+- keep PO omeprazole 40 mg OD
+- keep rivaroxaban PO 10 mg OD
+- keep losartan h 1tab od 
+- Keep PO Betapyn 500 mg TDS 
+- Follow up on Home Oxygen Support
+- keep pulmonology follow up
+- THE  FAMMILY  ARE WAITING  FOR  FINANCIAL  MEAN  TO  BUY  HOME  OXYGEN  MACHINE</div></section>
+<section id="w4-bed16" data-bed="16"><h2>Bed 16</h2><div class="n">IM  NOTE  (DR  AMAN  ,  RESIDENT  DIDIER  )   
+===============================
+
+80yo  F patient   known  HTN ,  hemorrhagic  stoke  admitted  in  delirium  after  several  months  of  bedbound 
+=found  to  have  infected  grade  3 pressure sore  with  gram  neg  sens  to  ceftriaxone  and  =meropenem  and  other  antibiotics
+=noN  resolving  sepsis  
+=surgery  denied  surgicaL  option  because  the  is  no  stable  
+=surgery  recommended   daily wet to dry dressing with Oxoferin solution
+=blood  culture  and  x ray  was  unremarkable 
+
+issue  
+	bp136/75	pr 98	 t36.8
+sitill  having  fever  
+confused  
+clear  lung  ,  normal  heart  sound
+soft  abdomen 
+sacral  infected  bed  sore  grade  3
+
+ASS
+LABS  ON 30.11.2026
+WBC  13.5  with  left  shift   hb  9.9  plt151
+crp  161
+
+<mark>ass  critically  ill  septic  patient </mark>
+
+
+1.keep   recommended   daily wet to dry dressing with Oxoferin solution as  surgery  recommended
+2.hold  ceftriaxon and  doxycycline  start  iv  meropenem  iv  1g  bid  
+3 . keep  paracetamol  iv  1g  tid
+4. d50 % 50mL every 8 hours
+5. give morphine 5mg tid
+6.  add  levonoc  40mg  sc  od</div></section>
+<section id="w4-bed17" data-bed="17"><h2>Bed 17</h2><div class="n">IM  NOTE  ( DR.Rukundo  ,  Resident  DIDIER)
+==================================
+
+41YO  admitted  for  liver cirrhosis   2/2    HEP  B  ND  C  (  currently  not  being  done  here but  tested  negative  for  HEP  B  at  NYARUGENGE  DH)ALD complicated  to  esophageal  varice  grade  4 ,gastric  varice  go2 on EGD
+
+Banding was  not done  //  because  of   gastric  varice
+Melena  and  hematemesis  resolved   
+
+Current  issues  -- 
+ watery  diarrhea/  stool  analysis  : no  white  blood  cell,  no  bacteria  seen   
+post-prandial  vomiting   
+
+
+BP  120/69  PR  73  T  36.2  15/15  SPO2: 92% on ra
+Mild conjunctiva  paleness, 
+Decreased air  entry in right  lung    with  crackles   
+Normal heart sounds
+Abdominal distension with shifting dullness  
+No limbs edema
+
+
+Wbc  3  hb  9.3  MCV: 88.6 plt  142  
+Asat  54  alat 35 total  bil  62  D bil 10  alp  111
+K 3.0 urea 1.9  creat  71
+
+U/Es  control  on  01.12.2026  
+urea  2.1  creat  57  k2.8 mag  0.5 
+
+<mark>ASS -  Signs  of  GOO
+    -  Hypokalemia  </mark>
+
+1.	ABUS-Sonographic features of chronic liver parenchymal disease with cirrhotic changes
+       Diffuse gallbladder wall thickening with pericholecystic fluid, likely secondary 
+       to underlying chronic liver disease and ascites.  ?acute cholecystitis
+2.	Diffuse moderate ascites.
+
+3.	No splenomegaly or portal vein dilatation.
+EGD done on 27/11/2026 reveals esophageal varices grade 4 with red signs and gastric varices grade 2 banding was not done due to the presence of gastric varices 
+CXR: showed diffuse ascites and air fluid levels
+
+
+1. Keep po propranolol 40 od
+2. Keep ceftriaxone iv 1g bid
+3. IV metronidazole 500mg tid
+3. Keep iv omeprazole 40mg bid  
+4. Give iv buscopam 20 mg tid 
+5 IV ondansetron 4mg tid 
+5. Give iv paracetamol 1g tid and morphine sc 5 mg PRN
+6. Give po Actimag Sirop 10ml tds 5/7
+7. keep   NG tube for decompression
+8.  give  kcl  40meq  iv  bid 
+9 .give   ORL  /  1 sachet  per  each  stool</div></section>
+<section id="w4-bed18" data-bed="18"><h2>Bed 18</h2><div class="n">IM  NOTE  (  DR  RUKUNDO  , RESIDENT  DIDIER  )  
+==================================
+
+20YO F ADMITTED  FOR   
+<mark>-STEROID  RESISTANT  MCD  (  RECEIVED  3  DOSES  OF   METHYLPREDNISOLONE)</mark>
+-RECEIVED  2 DAYS  OF  TACLOLIMUS  (  CURRENTLY  HELD )  
+
+<mark>COMPLICATED  BY  SEPSIS (  SOFT  TUSSUE  ABDOMINAL  INFECTION  ,  BACTEREMIA  W/  E-COLI  SENS TO MEROPENEM, CIPRO, BACTRIM AND STREP BACTEREMIA SENSITIVE TO VANCOMYCINE)  </mark>
+
+CURRENT  ISSUE :
+1.ABDOMINAL  SOFT  TISSUE  NECROSIS  
+2.OLIGULIC  ON  LASIX 
+3.RECCURENT  HYPOMAGNESEMIA
+ 
+NO  MORE  FEVER  ON  MEROPENEM  
+
+P/E
+BP 132/71 P 81 SPO2 94  T AFEBRILE R20
+PALE, NO SCLERAL JAUNDICE
+BODY  ANASARCA, MINIMAL  BASAL  LUNG  CRACKE
+ABDOMINAL  SOFT  TISSUE  NECROSIS  DIRTY  
+GRADE 3  B/L PITTING  EDEMA  
+
+LABS (01/12/26)
+WBC -29.8--25.4---26.4 (  1.12.2026)    W/  LEFT  SHIFT  
+HB-  8.2
+U/ES -  UREA  15  CREAT 54 N 141 K 3.8
+CRP  ON  28  .11.2026=  41   
+
+P/
+
+0. FOLLOW UP ON SURGERY REVIEW FOR THE ABDOMINAL WALL WOUND
+DAILY WOUND DRESSING WITH NUGEL 
+1. CONTROL FBC, LFT, U&amp;ES, 24 HOURS PROTEINURIA, LIPID PROFILE
+
+2. BACTEREMIA-30/11/2026
+ KEEP  IV MEROPENEM 500MG BID
+ ADD IV VANCOMYCINE 1G BID 
+
+3. VOLUME  OVERLOAD  /  NEPHROTIC 
+
+KEEP  LASIX  120MG   IV  TID  
+KEEP  SODIUM  HYDROCORTISONE  IV  50MG  TID
+
+4. HYPOMAGNENESEMIA  
+KEEP IV MGSO4 2G OD
+
+5. VIT  D  DEFICIENT  
+KEEP CALCIUM + VITAMIN D 1000/880MG 1TAB OD 1/12
+
+6. DYSILIPIDEMIA /  CARDIOVASCULRA  PROTECTION
+ KEEP  ATORVASTATIN  40MG  OD
+
+7.GASTRIC PROTECTION  
+ GIVE  PO  OMEPRAZOLE  40MG  PO  BID
+
+8.OTHER  
+
+KEEP  PRARACETAMOL IV  1G  TID 
+HOLD  HYDROCHLOROTHIAZIDE COMP 25MG 
+ADD  CAPTOPRIL  12.5 MG  BID 
+
+9.DVT  PROPHYLAXIS
+LEVONOX  S/C 40MG  OD
+
+10. ORAL  ULCER
+KEEP  FLUCONAZOLE  PO  200MG  BID
+
+SEVERE  HYPOALBUMINUEI
+GIVE   HUMMAN  ALBUMIN  IV  40MG  OD LAST DOSE TODAY
+PROTEIN ENRICHED DIET + NUTRITIONIST REVIEW</div></section>
+<section id="w4-bed19" data-bed="19"><h2>Bed 19</h2><div class="n">IM  NOTE  ( DR.Rukundo  ,  Resident  DIDIER)
+==================================
+
+41YO  admitted  for  liver cirrhosis   2/2    HEP  B  ND  C  (  currently  not  being  done  here but  tested  negative  for  HEP  B  at  NYARUGENGE  DH)ALD complicated  to  esophageal  varice  grade  4 ,gastric  varice  go2 on EGD
+
+Banding was  not done  //  because  of   gastric  varice
+Melena  and  hematemesis  resolved   
+
+Current  issues  -- 
+ watery  diarrhea/  stool  analysis  : no  white  blood  cell,  no  bacteria  seen   
+post-prandial  vomiting   
+
+
+BP  120/69  PR  73  T  36.2  15/15  SPO2: 92% on ra
+Mild conjunctiva  paleness, 
+Decreased air  entry in right  lung    with  crackles   
+Normal heart sounds
+Abdominal distension with shifting dullness  
+No limbs edema
+
+
+Wbc  3  hb  9.3  MCV: 88.6 plt  142  
+Asat  54  alat 35 total  bil  62  D bil 10  alp  111
+K 3.0 urea 1.9  creat  71
+
+U/Es  control  on  01.12.2026  
+urea  2.1  creat  57  k2.8 mag  0.5 
+
+<mark>ASS -  Signs  of  GOO
+    -  Hypokalemia  </mark>
+
+1.	ABUS-Sonographic features of chronic liver parenchymal disease with cirrhotic changes
+       Diffuse gallbladder wall thickening with pericholecystic fluid, likely secondary 
+       to underlying chronic liver disease and ascites.  ?acute cholecystitis
+2.	Diffuse moderate ascites.
+
+3.	No splenomegaly or portal vein dilatation.
+EGD done on 27/11/2026 reveals esophageal varices grade 4 with red signs and gastric varices grade 2 banding was not done due to the presence of gastric varices 
+CXR: showed diffuse ascites and air fluid levels
+
+
+1. Keep po propranolol 40 od
+2. Keep ceftriaxone iv 1g bid
+3. IV metronidazole 500mg tid
+3. Keep iv omeprazole 40mg bid  
+4. Give iv buscopam 20 mg tid 
+5 IV ondansetron 4mg tid 
+5. Give iv paracetamol 1g tid and morphine sc 5 mg PRN
+6. Give po Actimag Sirop 10ml tds 5/7
+7. keep   NG tube for decompression
+8.  give  kcl  40meq  iv  bid 
+9 .give   ORL  /  1 sachet  per  each  stool</div></section>
+<section id="w4-bed20" data-bed="20"><h2>Bed 20</h2><div class="n">NEPHRO NOTES: DR JEAN DE LA PAIX AND TEAM
+====================-==========
+
+52 female, 
+CKD 5- Anemia, CKD-MBD 
+s/p mandibular osteomyelitis, 
+multiple access failure, No recent HD
+
+D2 post re-admission for general body weakness and respiratory distress
+spend some days not on HD
+She is sick looking win kussmaul breathing,GCS=14/15
+stable at RA
+bilateral basal lung decreased air entry, no wheezes, no crackles
+warm extremities
+
+labs: hb=7.8, urea=35, last night ph=7.2, k=5.3
+
+<mark>ass/ metabolic acidosis , ckd-5, anemia,</mark>
+
+plan:
+
+DO HD TODAY: UF 1.5L, DURATION 3HOURS, QB/QD 200/400, HEPARIN FREE( NOTES: BEFORE STARTING HD, CHECK BP AND MAKE SURE HAS GOOD MAP ABOVE 70)
+Close vs monitoring
+potassium rich food restriction
+keep the rest of management here is the remaining cases</div></section>
+<section id="w4-bed21" data-bed="21"><h2>Bed 21</h2><div class="n">IM  note  (  DR  AMAN  ,  RESIDENT  DIDIER)
+=============================
+
+67-year-old male Known hypertensive with poor medication adherence for one month. Six-month history of progressively enlarging, painful right chest wall mass, the pain radiates to the right shoulder. Associated symptoms are night sweats, 10 kg weight loss, constipation and exertional dyspnoea.
+
+S/ 
+No new complaints.
+
+0/E
+General: Weak, cachectic, clinically stable.
+
+Vitals: BP 139/66 mmHg, HR 72 bpm, T 36.5 °C, RR 18/min, SpO₂ 93%.
+
+Examination: RUQ tenderness, soft abdomen, no organomegaly. Chest clear, normal S1/S2, GCS 15/15, no focal neurological deficits or oedema.
+
+Investigations (26/11/2026)
+Hb 11.0 g/dL, MCV 91.8 fL, WBC 4.75, PLT 509.
+Urea 6.0, Cr 66.3, K 4.2, Ca 2.60 mmol/L.
+CRP 81.6, ESR 119.
+CEA 22.13 ng/mL (elevated); CA 19-9, CA 15-3 and AFP normal.
+LFTs and albumin largely normal.
+
+CT chest/abdomen:
+
+Right 5th rib lesion with enhancing collection extending into the chest wall and anterior liver surface.
+Right 6th rib sclerosis.
+Hypodense hepatic lesion, likely evolving abscess.
+Multiple lytic vertebral lesions (T2, T6, T11, T12, L1, L3).
+RML passive collapse.
+No lung mass or lymphadenopathy.
+
+HIV  -NEG
+
+Ass
+67-year-old man with right rib/chest wall collection extending into the liver, multiple vertebral lytic lesions, constitutional symptoms, raised inflammatory markers and elevated CEA.
+
+<mark>Differential diagnosis:
+
+1-Metastatic malignancy, particularly colorectal carcinoma ,  prostate ,  testis.
+2-Disseminated TB with chest wall cold abscess and skeletal involvement.
+3-Multiple myeloma (MM).
+4-Chronic osteomyelitis, including actinomycosis.
+5-Amoebic liver abscess </mark>
+
+
+Plan
+0. Repeat the Chest and abdominal CT scan in our settings
+1. Tissue diagnosis
+- Review  of  surgery  after  imaging  
+
+2. For the suspected Liver abscess secondary to amoebiasis, keep: 
+    - Flagyl 500mg IV  tid started  on  26.11.2026
+    - Ceftriaxone 1g IV  bid  started  on  
+3. For pain and gastric mucosa protection against NSAIDs, keep:
+    - Tramadol 50 mg  P.O TID
+    - Diclophenac 100 mg P.O BID
+    - Omeprazole 20mg P.O BID
+
+4.  do  PSA ,  PELVIC  ABD  U/S  ---PVR</div></section>
+<section id="w4-bed22" data-bed="22"><h2>Bed 22</h2><div class="n">IM  NOTE  (  DR RUKUNDO  AND  TEAM  )  
+==========================
+
+62 Y O F WITH Three months hx of progressive abdominal pain, lethargy and anorexia then late develop  jaundice
+on b/o HTN for 7 years on amlodipine 5mg od , atenolol 25mg od 
+
+<mark>working diagnosis:
+- obstructive jaundice, R-FACTOR : 6.8, MRCP: High suspicion of cholangiocarcinoma 
+-malignat gastric ullcer (suspected, pending biopsy)</mark>
+
+
+S/ the patient was reffered to KFH for preliminary consultation for possible ERCP
+
+o: stable clinically
+p/e: BP 158/61 P 80, HR 70, SPO2 95% ON RA 
+jaundiced 
+soft abd with no palpable organomegaly 
+
+
+Plan: 
+-repeat lab update for KFH consideration
+- Follow up on Biopsy result (expected tomorrow)
+- Maintain Triple Therapy:started at 20/11/2026 
+- give  NS  0.9%  2L /24hours  
+-Iv buscopan 20mg tds 
+-keep  amlodipine  5mg od  atenolol  25mg  od 
+-Give maalox  10ml tid 
+-To refer to KFH tomorrow for ERCP</div></section>
+<section id="w4-bed23" data-bed="23"><h2>Bed 23</h2><div class="n">70 yo female patient  admitted with 5 days h/o   progressive generalized body weakness ,which was followed with shivering and abdominal pain .reported  subjective fever ,no dysuria
+she reports retrosternal burning sensation, abdominal bloating , poor appetite, hypersialorrhera
+
+she has been operated for cholecystitis in aug 26
+
+she is under f/u in neurology for head nodding and tremors 
+
+p/e: ill looking
+BP 161/87 P 89 spo2 96, T 36
+mild dehydration
+epigastric tenderness
+normal abdominal fullness
+
+labs + abd US requested yesrday are all normal 
+stool analysis and h-pylori pending, she is not getting stool
+
+<mark>A/ gastritis, ?PUD, r/o UTI, r/o sepsis, head nodding (? parkinson)</mark>
+
+P/ complete investigation with BC, urinalysis, H-pylori and stool analysis
+IV fluid NS 2lites /24h
+IV omeprazole 40mg bid 
+IV buscopan 
+if above investigations are normal, consider EGD</div></section>
+<section id="w4-bed24" data-bed="24"><h2>Bed 24</h2><div class="n">IM  NOTE  (  DR  RUKUNDO    TEAM  )  
+=======================
+
+76yo  female  patient  admitted  for  2mo  h/o  of  progressive  post-prandial  vomiting  ,  constitutional  symptoms
+
+
+EGD  --   ulceronecrotic tumor seen in distal part of the gastric body and in antrum/  biopsy  was  taken 
+
+PRELIMINARY  CT  SCAN  --  diffuse  obstructive  gastric  wall thickening  ,  pergastric  lymph  nodes  with  no  organ  metastais
+
+<mark>DX --GOO with  reccurent  hypokalemia   (  supplemented  last  night  )</mark>
+bp 136/68  pr 	 101	t 36.5  GCS  15/15  
+PINK   conjuctiva  ,  mild  dehydrated 
+Epigastric  tenderness
+
+
+
+PLAN  
+Keep RL 150mls /hours in 24 hours
+Keep Omeprazole 40mg iv bid 
+Keep Paracetamol  1g tds 
+Monitor vital signs
+do  potassium  control
+follow  up  on  biopsy  result 
+Follow  up  on  formal    abd  ct scan triple phase with contrast and chest ct scan Report</div></section>
+</div>
+<div id="empty">No beds match your search.</div>
+</main>
+<script>
+(function(){
+var cur='3',nav=document.getElementById('nav'),q=document.getElementById('q'),empty=document.getElementById('empty');
+function buildNav(){
+  nav.innerHTML='<span class="hint">Click a bed</span>';
+  var secs=document.querySelectorAll('#ward'+cur+' section');
+  secs.forEach(function(s){
+    if(s.style.display==='none')return;
+    var a=document.createElement('a');a.href='#ward'+cur;a.textContent=s.dataset.bed;
+    a.addEventListener('click',function(e){e.preventDefault();s.scrollIntoView({behavior:'smooth',block:'start'});});
+    nav.appendChild(a);
+  });
+}
+function filter(){
+  var t=q.value.trim().toLowerCase(),shown=0;
+  document.querySelectorAll('#ward'+cur+' section').forEach(function(s){
+    var ok=!t||s.textContent.toLowerCase().indexOf(t)>-1;
+    s.style.display=ok?'':'none';if(ok)shown++;
+  });
+  empty.style.display=shown?'none':'block';
+  buildNav();
+}
+function show(w,noScroll){
+  cur=w;
+  ['3','4'].forEach(function(x){
+    document.getElementById('ward'+x).classList.toggle('on',x===w);
+    document.getElementById('t'+x).setAttribute('aria-selected',x===w?'true':'false');
+  });
+  filter();
+  try{history.replaceState(null,'','#ward'+w);}catch(e){}
+  if(!noScroll)window.scrollTo(0,0);
+}
+document.querySelectorAll('.tabs button').forEach(function(b){b.addEventListener('click',function(){show(b.dataset.w);});});
+q.addEventListener('input',filter);
+function fromHash(){show(location.hash==='#ward4'?'4':'3',true);}
+window.addEventListener('hashchange',fromHash);
+fromHash();
+})();
+</script>
+</body>
+</html>
