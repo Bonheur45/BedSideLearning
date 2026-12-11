@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>IM Patients – Ward 3 &amp; Ward 4</title>
+<title>Bonheur Mwizerwa Bedside Learning!</title>
 <style>
 :root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);--bg:#f3f6f9;--card:#fff;--ink:#1c2733;--mut:#5d6b7a;--acc:#0b7a75;--mk:#fff0a8;--mkb:#e6b800;--bd:#dbe3ea}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#10171d;--card:#18222b;--ink:#e6edf3;--mut:#9aa8b6;--acc:#4fd1c5;--mk:#4a3f00;--mkb:#f2c400;--bd:#2a3743}}
@@ -20,10 +20,14 @@ main{max-width:960px;margin:auto;padding:16px 18px 60px;display:grid;gap:18px}
 section{background:var(--card);border:1px solid var(--bd);border-left:6px solid var(--acc);border-radius:12px;padding:16px 18px;box-shadow:0 1px 3px rgba(0,0,0,.06)}
 section h2{margin:0 0 10px;font-size:1.35rem;color:var(--acc);letter-spacing:.02em}
 .n{white-space:pre-wrap;overflow-wrap:anywhere}
+.n table{white-space:normal;border-collapse:collapse;width:100%;margin:.3em 0 .6em;font-size:.9rem;display:block;overflow-x:auto}.n th,.n td{border:1px solid var(--bd);padding:4px 8px;text-align:left;vertical-align:top;overflow-wrap:anywhere}.n th{background:var(--bg);color:var(--mut)}.n ul{white-space:normal;margin:.3em 0;padding-left:1.3em}
 mark{background:var(--mk);color:inherit;border-bottom:2px solid var(--mkb);border-radius:3px;padding:0 2px;font-weight:600}
 .tag{font-size:.7rem;font-weight:700;letter-spacing:.04em;vertical-align:middle;margin-left:8px;padding:2px 9px;border-radius:99px;border:1px solid var(--acc);color:var(--acc)}
 
-.tabs{display:flex;gap:8px;max-width:960px;margin:14px auto 0;padding:0 18px}
+.divs{display:flex;gap:8px;max-width:960px;margin:14px auto 0;padding:0 18px}
+.divs button{flex:1;font:inherit;font-weight:800;font-size:1.02rem;padding:12px 10px;border-radius:12px;border:2px solid var(--acc);background:var(--card);color:var(--acc);cursor:pointer}
+.divs button[aria-selected="true"]{background:var(--acc);color:var(--card)}
+.tabs{display:none;gap:8px;max-width:960px;margin:10px auto 0;padding:0 18px}.tabs.on{display:flex}
 .tabs button{flex:1;font:inherit;font-weight:700;padding:10px;border-radius:10px;border:1px solid var(--bd);background:var(--card);color:var(--acc);cursor:pointer}
 .tabs button[aria-selected="true"]{background:var(--acc);color:var(--card);border-color:var(--acc)}
 .tools{max-width:960px;margin:12px auto 0;padding:0 18px}
@@ -31,15 +35,83 @@ mark{background:var(--mk);color:inherit;border-bottom:2px solid var(--mkb);borde
 .hint{flex-basis:100%;text-align:center;color:var(--mut);font-size:.8rem;font-weight:600}
 .ward{display:none}.ward.on{display:grid;gap:18px}
 #empty{display:none;text-align:center;color:var(--mut);padding:30px}
+.home{max-width:960px;margin:auto;padding:0 18px 48px}
+.hero{padding:44px 0 26px}
+.eyebrow{display:inline-block;font-size:.72rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--acc);border:1px solid var(--acc);border-radius:99px;padding:3px 12px}
+.hero h1{margin:14px 0 8px;font-size:2.3rem;line-height:1.15;letter-spacing:-.01em}
+.hero p{margin:0;max-width:600px;color:var(--mut);font-size:1.05rem}
+.stats{display:flex;gap:10px;flex-wrap:wrap;margin:22px 0 4px}
+.stat{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:10px 16px;min-width:120px}
+.stat b{display:block;font-size:1.5rem;line-height:1.2;color:var(--acc)}
+.stat span{font-size:.78rem;color:var(--mut);font-weight:600;text-transform:uppercase;letter-spacing:.05em}
+.dvs{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:22px}
+.dv{background:var(--card);border:1px solid var(--bd);border-top:5px solid var(--acc);border-radius:16px;padding:22px;box-shadow:0 1px 3px rgba(0,0,0,.06);display:flex;flex-direction:column}
+.dv .ic{width:46px;height:46px;border-radius:12px;background:var(--bg);color:var(--acc);display:flex;align-items:center;justify-content:center;margin-bottom:12px}
+.dv .ic svg{width:26px;height:26px}
+.dv h2{margin:0;font-size:1.3rem}
+.dv .sub{margin:4px 0 16px;color:var(--mut);font-size:.92rem}
+.units{display:grid;gap:8px;margin-top:auto}
+.unit{display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;font:inherit;text-align:left;padding:12px 14px;border-radius:10px;border:1px solid var(--bd);background:var(--bg);color:var(--ink);cursor:pointer}
+.unit:hover,.unit:focus-visible{border-color:var(--acc);outline:none}
+.unit strong{display:block;color:var(--acc)}
+.unit small{color:var(--mut)}
+.unit .go{font-weight:800;color:var(--acc)}
+.privacy{margin-top:26px;padding:12px 16px;border-radius:12px;border:1px solid var(--bd);background:var(--card);color:var(--mut);font-size:.85rem}
+.privacy b{color:var(--ink)}
+.homebtn{display:inline-block;margin-bottom:8px;text-decoration:none;color:var(--acc);font-weight:700;font-size:.9rem;border:1px solid var(--bd);background:var(--card);border-radius:99px;padding:3px 12px}
+@media (max-width:640px){.stat{flex:1;min-width:0;padding:10px 12px}.stats{flex-wrap:nowrap}.dvs{grid-template-columns:1fr}.hero h1{font-size:1.8rem}.hero{padding-top:28px}}
+.site-footer{max-width:960px;margin:0 auto;padding:22px 18px calc(28px + env(safe-area-inset-bottom,0px));text-align:center;color:var(--mut);font-size:.88rem;border-top:1px solid var(--bd)}
+.site-footer a{color:var(--acc);font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.site-footer a:hover,.site-footer a:focus-visible{text-decoration:underline}
 </style>
+<link rel="stylesheet" href="bedside/bedside.css">
 </head>
 <body>
-<header><h1>IM Patients</h1><p>Ward 3 &amp; Ward 4 · Beds 1–24 · working diagnoses and differentials highlighted</p></header>
-<div class="tabs" role="tablist">
+<div id="home" class="home">
+<div class="hero">
+<h1>Bonheur Mwizerwa Bedside Learning!</h1>
+<p>Current notes for inpatients across the Division of Internal Medicine and the Division of Pediatrics. Choose a ward or unit to open its beds.</p>
+<div class="stats">
+<div class="stat"><b data-stat="beds">–</b><span>Beds listed</span></div>
+<div class="stat"><b>2</b><span>Divisions</span></div>
+<div class="stat"><b data-stat="units">3</b><span>Wards &amp; units</span></div>
+</div>
+</div>
+<div class="dvs">
+<div class="dv">
+<div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h4l2.5-6 4 12 2.5-6H21"/></svg></div>
+<h2>Division of Internal Medicine</h2>
+<p class="sub">Adult inpatient wards with working diagnoses and differentials highlighted.</p>
+<div class="units">
+<button class="unit" data-go="3" type="button"><span><strong>Ward 3</strong><small data-count="3"></small></span><span class="go">Open →</span></button>
+<button class="unit" data-go="4" type="button"><span><strong>Ward 4</strong><small data-count="4"></small></span><span class="go">Open →</span></button>
+</div>
+</div>
+<div class="dv">
+<div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="7" r="3.2"/><path d="M5 20c0-4 3-6.5 7-6.5s7 2.5 7 6.5"/></svg></div>
+<h2>Division of Pediatrics</h2>
+<p class="sub">Includes Neonatology, with Learn BedSide reviews checked against the national neonatal and ETAT protocols.</p>
+<div class="units">
+<button class="unit" data-go="neo" type="button"><span><strong>Neonatology</strong><small data-count="neo"></small></span><span class="go">Open →</span></button>
+</div>
+</div>
+</div>
+<div class="privacy"><b>Patient privacy.</b> These pages contain real patient notes. Keep them off public sites and public links, and remove names and identifiers before sharing outside the team.</div>
+</div>
+<div id="app" hidden>
+<header><a class="homebtn" href="#home">← Home</a><h1>Bonheur Mwizerwa Bedside Learning!</h1><p>Division of Internal Medicine (Ward 3 &amp; Ward 4, Beds 1–24) · Division of Pediatrics (Neonatology) · working diagnoses and differentials highlighted</p></header>
+<div class="divs" role="tablist" aria-label="Divisions">
+<button role="tab" id="dim" aria-selected="true" data-d="im">Division of Internal Medicine</button>
+<button role="tab" id="dped" aria-selected="false" data-d="ped">Division of Pediatrics</button>
+</div>
+<div class="tabs on" id="subim" role="tablist" aria-label="Internal Medicine wards">
 <button role="tab" id="t3" aria-selected="true" data-w="3">Ward 3</button>
 <button role="tab" id="t4" aria-selected="false" data-w="4">Ward 4</button>
 </div>
-<div class="tools"><input id="q" type="search" placeholder="Search notes in this ward (e.g. meropenem, cirrhosis)…" aria-label="Search notes"></div>
+<div class="tabs" id="subped" role="tablist" aria-label="Pediatrics units">
+<button role="tab" id="tneo" aria-selected="false" data-w="neo">Neonatology</button>
+</div>
+<div class="tools"><input id="q" type="search" placeholder="Search notes in this ward or unit (e.g. meropenem, cirrhosis, vancomycin)…" aria-label="Search notes"></div>
 <nav id="nav"></nav>
 <main>
 <div id="ward3" class="ward on">
@@ -2158,11 +2230,508 @@ do  potassium  control
 follow  up  on  biopsy  result 
 Follow  up  on  formal    abd  ct scan triple phase with contrast and chest ct scan Report</div></section>
 </div>
+<div id="wardneo" class="ward">
+<section id="wneo-bed1" data-bed="1" data-bedside="neo-1"><h2>Bed 1 · UMUKUNDWA KIARA (ID 869666) <span class="tag">NEONATE · DOL 11</span></h2><div class="n">NEONATOLOGY  :CONSULTANT DR AGABA  AND TEAM
+=========================
+
+DOL 11 NEONATE BORN UNDER GA DUE TO PEC+HELLP+AKI with HYPERKALEMIA AT 31W. BW 1.440kg, APGAR 2-4-7 RESUSCITATIONS DONE SINCE DELIVERY UP TO 3X (DURING ADMISSION IN NICU HAD ALSO 2 EPISODES OF APNEA).
+
+CW: 1.44 KG (10/12/2026)
+
+#AKI ===&gt; RESOLVED
+# HYPONATREMIA ===&gt;RESOLVED
+# HYPOKALEMIA ==&gt;RESOLVED
+# HYPERBILIRUBINEMIA ==&gt; RESOLVED
+<mark># NNS
+# RDS</mark>
+# NNJ ==&gt;RESOLVED
+<mark>#IVH GRADE 1 (BEDSIDE U/S)</mark>
+
+ON MEROPENEM D6
+     VANCOMYCIN D6
+
+
+S/ NO NEW ISSUE
+
+O/VS SPO2 94 % HR 148 T 36.9
+
+CNS:ACTIVE, FLAT OPEN FONTANELLES, GOOD TONE FOR AGE 
+RS: NOT IN DISTRESS, GOOD AIR ENTRY BILATERALL, CLEAR LUNGS
+CVS: WELL PERFUSED, S1S2 AUDIBLE, NO ADDED SOUND, NO MURMUR 
+GI: ABDOMEN IS NOT DISTENDED, SOFT, NO ORGANOMEGALY 
+
+ASS: HEMODYNAMICALLY STABLE
+        NNI
+
+LABS: Urea 9.5, Creat 118.9, Na 131, K 2.8, Mg 1.15, Ca 1.89, Alb 26, TSB 160.3, DSB 10.5, WBC 2.91, HB 20.4, MCV 103, PLT 84, NEUTRO 47%, CRP 9.8
+
+
+LABS TODAY :03/12/2026 ; NA;140 ,K;6.4 ,CL;120 ,BILIRUBIN ; TOTAL ;120 ,DIRECT ;6,9 ,HB;19 ,PLT ;50 ,WBC;3,58 
+
+PLAN: 
+Do Control Labs ( FBC, Electrolytes, CRP)
+KEEP EBM 20 ML/3H ==111ML/DAY
+
+ KEEP MEROPENEM IV 30 MG BID
+ VANCOMYCIN IV 21 MG BID 
+ MONITOR PERFUSION
+ MONITOR ANY BLEEDING TENDENCY
+ MONITOR GLYCEMIA 6 HRLY
+ KEEP CAFFEINE 15 MG OD</div></section>
+<section id="wneo-bed2" data-bed="2" data-bedside="neo-2"><h2>Bed 2 · MWIZERWA CHANCE ANAELLA (ID 870455) <span class="tag">NEONATE · DOL 8</span></h2><div class="n">Notes by Dr AGABA and Team
+===================
+
+DOL 8 PRETERM AT 33w5 day  BW 1.18 KG BORN ON TWIN ONE HAS VANISHED
+CW: 1.165 (10/12/2026) CGA 34W 5 DAY 
+    
+   DX  
+   
+      #PMT
+      #VLBW
+      #RDS(RESOLVED)
+
+ON RA
+
+Vitals: 
+HR: 147, T: 36.8 RR: 46
+
+ON EBM 17ML/3HRLY
+
+S/ NO ISSUE
+
+O/ALERT ,NOT IN RESPIRATORY DISTRESS
+
+vs: hr ; 138 bpm, spo2 : 95 % on RA, to : 36.8 , rr: 48 c/min 
+
+CNS: ALERT ACTIVE NORMAL FONTANELLE 
+CVS: WELL PERFUSED S1 AND S2 ARE AUDIBLE NO ADDED SOUNDS
+RS:SYMMETRIC CHEST EXPANSION CLEAR LUNGS
+GIT: ABDOMEN IS SOFT NOT DISTENDED, NO ORGANOMEGALY
+MSK: NO LIMBS DEFORMITY
+
+LABS :<table><thead><tr><th>Date</th><th>Results</th></tr></thead><tbody><tr><td>04/12/2026</td><td>UREA 3.6 CREAT 97.8 WBC 7.26 HB 22 HCT 59.2 PLT 120  CRP 2.4</td></tr><tr><td>07/12</td><td>TOT BIL 183 DIR BIL 9.6 ( NOT IN PHOTOTHERAPY)</td></tr></tbody></table> A:STABLE 
+
+PLAN:  
+
+- INCREASE   ebm 20  mls 3 hourly- ( increased from 17 mls/3hrly)
+- CAFFEINE IV 10 MG OD
+- MONITOR V/S
+-KEEP KMC</div></section>
+<section id="wneo-bed3" data-bed="3" data-bedside="neo-3"><h2>Bed 3 · RUTERANA BIGWI ASHER BLESSING (ID 867106) <span class="tag">NEONATE · DOL 28</span></h2><div class="n">NICU NOTES DR Shofel AND TEAM 
+======================
+
+DOL 28 MALE BABY  BORN 
+PRETEM AT  31W6 DAYS-----CGA 35W 1 D
+BW  1.580KG DELIVERED BY C/S FOR NRFHR WITH ABRUPTION PLACENTA ON B/G OF PREECLAMPSIA. 
+
+#PMT /LBW 
+#RDS ==&gt; RESOLVED
+#NNI RESOLVED 
+#SHOCK/SEPTIC (RESOLVED)
+# GER GRADE 3 
+# IVH GRADE II ( BEDSIDE U/S)
+
+
+WEIGHT :<table><thead><tr><th>Date</th><th>Weight</th></tr></thead><tbody><tr><td>1/12/2026</td><td>1.36</td></tr><tr><td>3/11</td><td>1.375KG</td></tr><tr><td>7/12/2026</td><td>1.350KG</td></tr><tr><td>10/12/2026</td><td>1.340 KG</td></tr></tbody></table>D18  POST EXTUBATION
+
+S/ No New Issue
+
+O/E: STABLE ON ROOM AIR 
+
+Vitals: T: 36.8, HR: 156, RR: 48, SPO2: 91.
+
+CNS: ALERT ,ACTIVE , FLAT OPEN FONTANELLES, GOOD TONE , OPISTOTONIC POSITION 
+RS: CHEST SYMMETRY,NO RESPIRATORY DISTRESS CLEAR LUNGS
+CVS: WARM EXTREMITIES,CRT &lt;3SEC,PALPABLE PULSES,S1&amp;S2 AUDIBLE NO ADDED SOUNDS
+MSK: NO JAUNDICE, SWOLLEN RIGHT LEG FROM TISSUEING IV LINE 
+GIT:SOFT ,NON DISTENDED ABDOMEN,BS PRESENT
+
+ASS: STABLE 
+
+PLAN
+
+F: TF : 191 ML/KG/DAY ---32 ML/3HR (Increased from 30 ml/ 3HRS) + fortification
+    - Give 1.5 ml IF ( o.8kcal/ml)
+
+R: MONITOR WORK OF BREATHING AND SPO2
+I:MAINTAIN IPC
+C:MONITOR PERFUSION AND URINE OUTPUT 
+H:MONITOR FOR ANY BLEEDING TENDENCY
+START MULTIVITAMIN 1ML OD
+START FERCEFOL 0.5ML OD
+START VITAMIN D 400IU 0D
+M: GLYCEMIA 6 HRY
+O: CLOSE MONITORING OF VITAL SIGNS
+
+
+NB: FEEDS TO BE DONE WITH PROPPED UP POSITION WHILE IN KMC, PLEASE PUT A MONITOR AS WELL , MOTHER EDUCATION WAS DONENICU NOTES DR Shofel AND TEAM 
+================================================</div></section>
+<section id="wneo-bed4" data-bed="4" data-bedside="neo-4"><h2>Bed 4 · AGWIZE ABE DAVY BLAISE (ID 860159) <span class="tag">NEONATE · DOL 64</span></h2><div class="n">NEONATOLOGY NOTE DR Shofel +TEAM
+--------------------------------------------------- 
+
+DOL 64 male neonate born at 26w3d --CGA35w4d
+Bw 0.95 kg  
+
+CW 1,350 KG -&gt; 1.155KG -&gt; 1.280 KG  7/12/2026
+
+# SEVERE PMT /ELBW
+#BPD ??
+#IVH GRADE II  &lt;---IVH GRADE 3 
+#HYPONATREMIA OF 131
+#ANEMIA OF PREMATURITY (Recurrent)
+
+CURRENTLY ON
+
+Ebm:28ml/3hrly====&gt;175ML/KG/DAY with fortification 0.8kcal/ml---140kcal/kg/day
+ - HYDROCORTIAZIDE po 2mg/kg BD D10
+ - Fercefol syrup 0.5 ml OD ,multivitamin sp 0.5 ml OD, Vitamin D 400 IU OD
+ - Prednisolone 2 mg/kg OD
+
+
+S/STILL DESATURATING  ON RA 
+
+O: 
+VS:SPO2: 96% on 0.5 Ml/min, HR:148 RR: 46 ,T:36.8
+
+CNS: alert, soft fontanelle, no dysmorphic features 
+RS: chest symmetry,no respiratory distress with clear lungs 
+CVS: warm extremities, crt &lt;3 sec, s1 and s2 are audible no added sounds 
+GI: non distended abdomen, soft, passing greenish stools 
+
+LABS:<table><thead><tr><th>Date</th><th>Results</th></tr></thead><tbody><tr><td>initial labs</td><td>Hb: 17.9 WBC: 37.5, Plt: 242  ,total bil: 133( above photo range ,)Na:154 K: 7.1 <br>Hb:19.1 PLT:397 WBC:51.96  Blood culture : CONS</td></tr><tr><td>01/10</td><td>Hb: 16.3 WBC:45.06 PL:402 ,Na: 174 K:6.9 urea: 24.6 creat: 134 CRP: 4.3</td></tr><tr><td>03/10</td><td>Bil:192 ,Na:143 K:3.8 Urea: 1.1 Creat:32.9 CRP:0.2 Hb: 14.1 WBC: 45.42 Plt:296</td></tr><tr><td>05/10</td><td>Hb: 13.6 WBC: 31.0 Plt : 167 CRP: 1.3</td></tr><tr><td>08/10</td><td>urea:8.9 Creat:64.4(from32.9), Na:140 K: 2.3 Hb:11.6 WBC:30.9 Plt:262 CRP:44.5</td></tr><tr><td>10/10</td><td>Na: 138 K: 4.3 Hb: 16.7 WBC: 12.72 CRP: 13.7</td></tr><tr><td>15/10</td><td>Hb:11.7 PLT:155 CRP: 3.7 from 13.7</td></tr><tr><td>25/10</td><td>HB: 10.2 WBC: 7.01 plt :219 K: 3.7 Mg:0.9 Na: 141</td></tr><tr><td>29/10/2026</td><td>Na 140, K 2.7, CRP 65.1, Hb 13.4, WBC 10.43, PLT 171</td></tr><tr><td>31/10/2026</td><td>urea 3.2,creat 29,na 135,k 2.9,mg 0.780,cl 104,ca 2.03,alb 23</td></tr><tr><td>6/11/2026</td><td>K 2.7, HB 8.7</td></tr><tr><td>25-26/11/2026</td><td>Hb 12.9, WBC 12.6, PLT 220, Na 131, K 2.6, Urea 2.2, Creat 31.1, Ca 2, Mg 0.78, Alb 29, ALP 191, CRP 36.2;</td></tr><tr><td>09/12/2026</td><td>Na: 136 K: 4.5 Mg: 0.61, Cl: 104, Ca: 2.27, Alkaline Phosphatase: 859, WBC: 11.48, Hb: 10.3, MCV: 84, PLT: 199</td></tr></tbody></table>Hemoculture with staph coagulase negative, Toxoplasmosis and Rubella negative, VDRL neg 
+LABS 0N 2/12/2026 HB 15.2,WBC17,NA 131 ALCALINE PHOSPHATE 880
+
+Plan: 
+- prednisolone 2mg od D2 
+- Keep ebm:28ml/3hrly====&gt;180ML/KG/DAY with fortification WITH 1.3ML OF IF( 0.8kcal/ml---144kcal/kg/day)
+- Keep on Oxygen  nasal prongs    
+- Do nasal washout PRN
+- keep HYDROCORTIAZIDE po 2mg/kg BD D10
+- keep EBM 28ml/3hrs  and monitor tolerance
+- weekly follow up IVH by  transfontanelle
+- Intermittent kmc
+- keep fercefol syrup 0.5 ml OD ,multivitamin sp 0.5 ml OD,INCREASE   Vitamin D 800 IU OD
+- Control labs: FBC and Electrolytes.</div></section>
+<section id="wneo-bed5" data-bed="5" data-bedside="neo-5"><h2>Bed 5 · HAKIZIMANA IRAGANJE GALEN (ID 864729) <span class="tag">NEONATE · DOL 40</span></h2><div class="n">Neonatology notes by DR AGABA  +TEAM
+----------------------------------------------
+
+DOL 40 PRETERM MALE BABY BORN BY C/S DUE TO PRETRM LABOR ON 1X UTERINE SCAR
+GA 27W2D , CGA 32W0D,BW 1.075KG 
+
+CW:<table><thead><tr><th>Date</th><th>Weight</th></tr></thead><tbody><tr><td>16/11/2026</td><td>1 KG</td></tr><tr><td>19/11/2026</td><td>1.040KG</td></tr><tr><td>23/11/2026</td><td>1090 KG</td></tr><tr><td>30/11</td><td>1.256KG</td></tr><tr><td></td><td>1.335</td></tr><tr><td>10/12/2025</td><td>1.590KG</td></tr></tbody></table>
+#EPMT/ELBW
+#RDS(RESOLVED)
+
+
+ON:   
+CAFFEINE PO 10MG OD
+SUPPLEMENTS
+EBM 34ML/3HRS---183ML/KG/DAY WITH FORTIFICATION 1.5ML OF IF---151KCAL/KG/DAY
+
+Events (8/12/2026):
+- transfused with 15ML/KG/ OVER 3 HRS ==&gt; 22 ML OVER 3HRS
+
+
+S:  MILD RESPIRATORY DISTRESS
+
+Vitals: T: 36.5, HR: 144, RR 36, SPO2 94% on OXGEN 
+
+O: ALERT, MILD Respiratory Distress, No DYSMORPHIC FEATURE
+CNS: ALERT, NORMAL FONTANELLE, WEAK REFLEXES(NORMAL FOR AGE)
+CVS: WARM EXTREMITIES, CRT &lt; 2 SEC,PALPABLE PULSES , PALLOR ,S1 AND S2 ARE AUDIBLE
+RS: MILD RESPIRATORY DISTRESS,BILATERAL AIR ENTRY, ClEAR LUNGS
+GIT: SOFT ,NON DISTENDED ABDOMEN, ON TENDER ,NO ORGANOMEGALY
+MSK: NO PALLOR ,NO JAUNDICE, NO DEFORMITY
+
+Labs on 8/12/2026:
+Urea: 1.9, Creat: 48.6, Na: 137, K: 5.4, Mg: 1.24, CL-: 107, Ca: 2.27, ALB: 30, ASAT: 43 ALAT: 14, GGT: 70, HB: 8.5, MCV: 91.5 WBC: 13.9, PLT: 290, CRP: 8.2
+
+ASS: IMPROVING
+
+PLAN :
+- Control labs (FBC, ELECTOLYTES, CRP and BLOOD CULTURE)
+- Give Meropenem 62 mg TDS 7/7
+- Give Amikacin 16 mg OD 
+- PUT ON OXYGEN 1L/MIN VIA NASAL CANULA 
+- EBM 34ML/3HRLY---183ML/KG/DAY+IF 1.6ML----151KCAL/KG/DAY(0.8KCAL/ML)
+- KEEP SUPPLEMENTS, 
+-  Fercefol 1 ml OD
+-  KMC
+- KEEP CAFFEINE 10MG OD</div></section>
+<section id="wneo-bed6" data-bed="6" data-bedside="neo-6"><h2>Bed 6 · CUNDA ABE BUENA TAKYLA (ID 863940) <span class="tag">NEONATE · DOL 46</span></h2><div class="n">NEONATOLOGY  NOTE by Dr AGABA AND TEAM
+=============================
+
+A DOL 46  FEMALE PATIENT BORN @30W6D BY C/S DUE TO MOTHER WITH PRE-ECLAMPSIA. BABY BORN WITH 1.06KG APGAR 8-9-9. NO MATERNAL HISTORY OF INFECTION RISK (NO RECENT UTI, NO PROM, NO FEVER).
+
+BGA: 30W6D ..........CGA 38W 2D
+BW: 1.06KG........CW:<table><thead><tr><th>Date</th><th>Weight</th></tr></thead><tbody><tr><td>12/11/2026</td><td>1.125kg</td></tr><tr><td></td><td>1.225G (+22G/KG/DAY OF WEIGHT GAIN)</td></tr><tr><td>16/11/2026</td><td>1.28 KG</td></tr><tr><td>02/12/2026</td><td>1.33 KG</td></tr><tr><td>7/12/2026</td><td>1.315 KG</td></tr><tr><td>10/12/2026</td><td>1.365 KG</td></tr></tbody></table>DDX:
+1. PMT/VLBW
+2. RDS-RESOLVED
+3. IUGR
+4.NNS (KLEBSIELLA SPECIE SENSITIVE TO IMIPENEM, CIPROFLOXACIN, AND GENTAMYCIN,RAISED CRP+VOMITING) ==&gt; RESOLVING
+5.GERD??
+6 IVH GRADE II ( 02/12/2026)
+7. ROP 
+
+ON: 
+
+-FLUCONAZOLE D12
+- SUPPLEMENTS VIT D FERCEFOL MULTIVITAMIN
+- CIPROFLOXACIN 
+- EBM 30 ML/3 HRLY 
+
+ISSUE: NO NEW ISSUE 
+            
+
+VS:  SPO2: 95% on RA, HR: 144, RR:42, T: 36.6
+
+RS:B/L CHEST EXPANSION WITH GOOD AIR ENTRY, WITH NO RESP DISTRESS, CLEAR LUNGS
+
+CVS: WARM EXTREMITIES, CRT: 2 SECS, STRONG PERIPHERAL PULSES WITH NORMAL HEART SOUNDS
+
+GI: SOFT, NON-DISTENDED ABDOMEN, PATENT ANUS
+
+CNS: ALERT, ACTIVE
+
+MSK : NO JAUNDICE, NO JOINT DEFORMITY
+
+ASS: CLINICALLY STABLE ON RA
+
+ LABS:<table><thead><tr><th>Date</th><th>Results</th></tr></thead><tbody><tr><td>23/11/2026</td><td>HB:12 FROM 6.1 NORMAL PLT, K:3.3(ON VOMITTING), CRP:13</td></tr><tr><td>01/12/20206</td><td>Urea 1.2, Creat 40, Na 135, K 4.8, Mg 0.6, Alb 21, WBC 11.89, HB 11.3, PLT 377, MCV 100, NEUTRO 32.6%, CRP 127.3</td></tr><tr><td></td><td>CRP 21</td></tr><tr><td>8/12/2026</td><td>WBC 17,72 HB 9.4,PLATELETS 451,CRP 21</td></tr></tbody></table>ASS: HEMODYNAMICALLY STABLE
+
+PLAN:
+
+INCREASE EBM:30 ML/3 HRS====&gt;175 ML/KG/DAY  FORTIFY AT 0.8 KCL/ML ADD 1.5 ML 
+MONITOR SPO2, RR AND SIGNS OF RESPIRATORY DISTRESS
+Keep FLUCONAZOLE SYRUP D11
+KEEP CIPROFLOXACIN 10MG/KG/DOSE==&gt; 13MG 12HRLY ( STARTED ON 01/12/2026) D10       MONITOR HR, PERFUSION
+KEEP fercefol sp 1 ml od and 
+keep only VIT D 400 iu od
+give supplements at different hours
+INTERMITTENT KMC
+MONITOR WEIGHT TWICE A WEEK.
+OPTHALMOLOGY FOLLOW UP</div></section>
+<section id="wneo-bed7" data-bed="7" data-bedside="neo-7"><h2>Bed 7 · ATONE GRAZIELLA (ID 864402) <span class="tag">DISCHARGED</span></h2><div class="n">NEONATOLOGY NOTES DR SHOFEL +TEAM
+---------------------------------------------------------------
+
+DOL 41  FEMALE PREMATURE NEONATE BORN BY EMERGENT C/S FOR PEC + SF 
+AT 33W7DAY---, BW:1.435KG---- 
+CW: 1.455 -&gt; 1.515 kg (7/12/2026)
+
+*RDS/PMT/VLBW
+*BREASTFEEDING JAUNDICE-RESOLVED
+*GERD???
+* ANEMIA OF PREMTAURITY 
+
+ON:EBM 38ML/3HRS =======&gt;200 ML/KG/DAY+FORTIFICATION 1.6ML WITH INFANT FORMULAR==0.8KCAL/ML===147KCAL/KG/DAY/
+
+ISSUE: NO NEW COMPLAINT 
+
+VS: T: 36.8 , HR:145,  SPO2:96% ON RA  RR:48
+
+CNS: ALERT, ACTIVE WITH NORMAL REFLEXES 
+CVS: WELL PERFUSED, STRONG PERIPHERAL PULSES
+RS:  NO RESP DISTRESS
+GI: SOFT ABDOMEN, NO DISTENTION, NO ORGANOMEGALY, PASSING STOOL
+MSK:NORMAL
+LABS:<table><thead><tr><th>Date</th><th>Results</th></tr></thead><tbody><tr><td>31/10</td><td>UREA 2,CERAT 78.3,NA 140,K 5.1,CL 111,CA 2.270,ALB 36,HB 18.8,WBC 8.97,PLT 226,CRP 1.7</td></tr><tr><td>8/12/2026</td><td>Urea: 1.5 Creat: 43.9 Na: 137, k: 5.4, Cl-: 109, Ca: 2.79, ALCALINE PHOSPHATE : 298, Hb: 13.8, MCV: 93.8, WBC: 11.36, PLT: 316, CRP: 0.3</td></tr></tbody></table>ASS: CLINICALLY STABLE 
+PLAN/
+
+- KEEP EBM 38ML/3HRS =======&gt;200 ML/KG/DAY+FORTIFICATION 1.6ML WITH INFANT FORMULAR==0.8KCAL/ML===147KCAL/KG/DAY
+- MONITOR TOLERANCE
+- KEEP KMC
+- MONITOR WEIGHT GAIN
+- SUPPLEMENTS (FERCEFOL SYRUP 0.8ML OD,MULTIVITAMIN SYRUP 1ML OD)
+VITAMIN D  800IU OD</div></section>
+<section id="wneo-bed8" data-bed="8" data-bedside="neo-8"><h2>Bed 8 · GWIZA NAYISI ELOHIM (ID 870645) <span class="tag">NEONATE · DOL 7</span></h2><div class="n">NICU NOTE: DR AGABA AND TEAM
+=====================
+
+DOL 7 BORN AT TERM WITH 3580gr BY EMERGNECY C/S DUE TO OBSTRUCTED LABOR ON B/G OF CHORIOAMNIONITIS BORN ON G2P1
+
+# TTN
+# NNI 
+# HIE III
+
+ON OXYGEN
+EBM  60 ML/3HRLY  ML/KG/DAY
+MEROPENEM AND VANCOMYCIN D3
+KEPPRA  SP 0.5 ML BID ( 30 MG/KG/DAY)
+
+ISSUES: NO NEW ISSUE
+
+O/ STABLE 
+TO 36.8 HR 140 BPM, RR 42, SP02 96 % ON RA 
+
+CNS; ALERT, AWAKE, NO MYDRIASIS 
+RS; NO SIGNS OF RESPIRATORY DISTRESS, WITH BILATERAL AIR ENTRY, WITH CLEAR LUNGS
+CVS; WARM EXTREMITIES, STRONG AND REGULAR PULSES, NO HEART MURMUR 
+GIT; NON DISTENDED ABDOMEN, SOFT, NO ORGANOMEGALLY 
+LABS: WBC 20 HB 15.5 PLT 263 CRP 23  UREA 8.7 CRET 77.7 NA 135 K 6.6 MG 1.14 CL 103 CA 2.2 TOT BIL 104 DIR BIL 7.1
+
+PLAN; 
+          - INCREASE EBM TO 60 ML/3 HRLY 
+          -KEEP MEROPENEM AND VANCOMYCIN
+          - KEPPRA MAINTENANCE 0.5 ML BID
+          - MONITOR GLYCEMIA EVERY 8 HOURS 
+          - MONITOR VITAL  SIGNS
+          - FAMILY EDUCATION WAS DONE</div></section>
+<section id="wneo-bed9" data-bed="9" data-bedside="neo-9"><h2>Bed 9 · ISHAMI MIGUEL (ID 858373) <span class="tag">NEONATE · DOL 74</span></h2><div class="n">NICU NOTE: DR AGABA AND TEAM
+=============================
+
+DOL 74 MALE NEONATE BORN AT 26W3D BY EARLY ULTRASOUND FROM A MOTHER WHO HAD PPROM FOR 4 DAYS. SHE RECEIVED 4 DOSES OF DEXAMETHASONE. BW 0.84 KG
+CGA: 34W4D
+CURRENT WEIGHT:<table><thead><tr><th>Date</th><th>Weight</th></tr></thead><tbody><tr><td>23/11/2026</td><td>0.93KG</td></tr><tr><td>1/12/2026</td><td>1.02KG</td></tr><tr><td>3/12</td><td>1.17KG</td></tr><tr><td>7/12</td><td>1.105KG</td></tr></tbody></table>#SEVERE PMT /ELBW
+#IVH GRADE II  &lt;---IVH GRADE 3 
+#ROP(?)---TO BE TRANSFERED AT KABGAYI
+#HYPONATREMIA OF 133
+#HYPOKALEMIA OF 2.9
+#ANEMIA OF PREMATURITY, TRANSFUSED ON 01/12/2026(CURRENT HB 10.4 0N 8/12)
+#NNI(RESOLVED)
+
+S/NO NEW ISSUE
+
+O: 
+VS:SPO2: 93% ON ROOM AIR ,HR:148  RR: 44 ,T:36.8
+
+CNS: ALERT, SOFT FONTANELLE, NO DYSMORPHIC FEATURES 
+RS: CHEST SYMMETRY,NO RESPIRATORY DISTRESS WITH CLEAR LUNGS 
+CVS: WARM EXTREMITIES, CRT &lt;3 SEC, S1 AND S2 ARE AUDIBLE NO ADDED SOUNDS 
+GI: NON DISTENDED ABDOMEN, SOFT, PASSING STOOL
+
+PLAN: 
+
+- KEEP EBM:27ML/3HRLY====&gt;195.4ML/KG/DAY WITH FORTIFICATION 1.4ML OF INFANT FORMULA(0.8KCAL/ML--156.3 KCAL/KG/DAY)
+-KEEP ADDING A PINCH OF SALT IN FEEDS
+-KEEP PO KCL 2MEQ BID 
+-RDV AT  KABGAYI FOR ROP ON 30/12
+          
+- KEEP MONNITORING SPO2 AND RESPIRATORY PATTERN
+      
+-INCREASE FERCEFOL SYRUP TO 0.8 ML OD ,
+-KEEP MULTIVITAMIN SP 0.5 ML OD, VITAMIN D 400 IU</div></section>
+<section id="wneo-bed10" data-bed="10" data-bedside="neo-10"><h2>Bed 10 · ISHIMWE ALBIE LOIC (ID 870741) <span class="tag">NEONATE · DOL 5</span></h2><div class="n">NEONATOLOGY NOTES BY DR AGABA +TEAM
+======================================
+
+DOL 5  Male baby born to a mother known with Diabetes, 
+BW: 5kg, Born at Term by C/S 
+on EBM 70 ML/3H
+
+S/  NO NEW ISSUE 
+breast feeding well, able to pass stool and urine.
+
+O/ clinically stable; not in respiratory distress and no dysmorphic features but jaundiced skin in the face and trunk
+
+CNS: alert ,Normal  fontanelle,normal primitives reflexes
+CVS: warm extremities,strong and regular peripheral pulses, s1 &amp; s2 audible with no added sounds
+RS: No chest deformity, symmetrical chest rise, clear lungs on auscultation
+GI: Non-distended, soft abdomen with no organomegaly
+MSK: no limb deformity
+GU: Normal male genitalia
+LABO :TOT BIL 340,LDH 1950 WBC 6,72 HB 21,PLATELETS 42
+
+ASS:   Neonatal Jaundice 
+        MACROSOMIA
+
+
+PLAN:
+START IV  AMPICCILLIN  50 MG/KG BID 
+IV CEFOTAXIM 50 MG /KG BID
+KEEP  PHOTOTHERAPY 
+ EBM 80  ML/3H+IV FLUID 10.8 ML/H ==180ML/KG/DAY
+MONITOR VS AND GLYCEMIA</div></section>
+<section id="wneo-bed11" data-bed="11" data-bedside="neo-11"><h2>Bed 11 · MBABAZI LIZ ANAIS (ID 871369) <span class="tag">NEONATE · DOL 1</span></h2><div class="n">NEONATOLOGY NOTES BY DR AGABA +TEAM
+======================================
+
+A DOL 1 Female Newborn, Born Term by c/s with 3,5kg.   Mother had fever during labor 
+
+Admitted for: 
+
+# Ruling out Infection
+  
+O/ clinically stable; not in respiratory distress and no dysmorphic features 
+
+Vitals:
+HR: 138 T: 36.6 spo2: 95 on RA RR: 38
+
+
+CNS: alert ,Normal  fontanelle,normal primitives reflexes
+CVS: warm extremities,strong and regular peripheral pulses, s1 &amp; s2 audible with no added sounds
+RS: No chest deformity, symmetrical chest rise, clear lungs on auscultation
+GI: Non-distended, soft abdomen with no organomegaly
+MSK: no limb deformity
+GU: Normal female genitalia
+ass: NNIR (maternal fever)
+
+
+P/
+- Do CRP and Electrolytes and follow up on prior labs requested
+- Encourage breast Feeding</div></section>
+<section id="wneo-bed12" data-bed="12" data-bedside="neo-12"><h2>Bed 12 · NSHIMIYIMANA AZLAN (ID 871282) <span class="tag">DISCHARGED</span></h2><div class="n">NICU DAY NOTES BY DR AGABA AND TEAM
+=====================================
+
+DOL 2 BORN AT  34 W4 D WITH 2.3KG FROM MOTHER WHO HAS  PPROM ON B/G OF  1X UTERINE SCAR ,ON B/G OF EPILEPSIA ON KEPRA 
+
+
+
+S: NO NEW ISSUE
+
+O/E:ALERT .NOT IN DISTRESS
+VS: HR:153,RR 48,SPO2 100%  ON OXYGEN 
+CNS :ALERT ,NORMAL FONTANELLE,NORMAL PRIMITIVE REFLEXES FOR HIS AGE )
+CVS :WELL PERFUSED,CRT&lt;2 SEC,STRONG PERIPHERAL PULSES, NORMAL HEART SOUNDS
+RS:NOT IN RESPIRATORY DISTRESS ,CLEAR LUNGS
+GI:ABDOMEN IS SOFT NOT DISTENDED ,NO ORGANOMEGALY, NORMAL UMBILICAL STUMP
+GU:NORMAL  GENITALIA  
+MSK:NO LIMBS DEFORMITY
+
+ass: IMPROVED
+
+PLAN:DISCHARGE</div></section>
+<section id="wneo-bed13" data-bed="13" data-bedside="neo-13"><h2>Bed 13 · RUTAYISIRE NOLLA (ID 871232) <span class="tag">NEONATE · DOL 2</span></h2><div class="n">NICU DAY NOTES BY DR AGABA AND TEAM
+=====================================
+
+newborn female  on d2 ,Born by c/s with 3,3kg  
+Admitted for NNI 
+ s:vomiting 
+O/ clinically stable; not in respiratory distress and no dysmorphic features 
+
+CNS: alert ,Normal  fontanelle,normal primitives reflexes
+CVS: warm extremities,strong and regular peripheral pulses, s1 &amp; s2 audible with no added sounds
+RS: No chest deformity, symmetrical chest rise, clear lungs on auscultation
+GI: Non-distended, soft abdomen with no organomegaly
+MSK: no limb deformity
+GU: Normal female genitalia
+ass:NNI
+labo:wbc 4,82,hb 17,2 platelets 248
+
+PLAN:keep iv ampiccillin 50mg/kg bid 
+keep  gentamycin 5  mg/kg od 
+ encourage breastfeeding   
+Monitor vs and close monitoring of vomiting</div></section>
+<section id="wneo-checks" data-bed="Check"><h2>Entries to check against the source notes <span class="tag">TO CHECK</span></h2><div class="n"><ul><li><strong>Bed 1:</strong> EBM 20 ml 3-hourly is about 160 ml/day, but the note says 111 ml/day.</li><li><strong>Bed 5:</strong> last weight (1.590 kg) is dated 10/12/2025; probably 2026. Weight jumps from 1.335 to 1.590 kg.</li><li><strong>Bed 6:</strong> one lab date is written "01/12/20206". Plan says "increase EBM" but the dose still reads 30 ml 3-hourly.</li><li><strong>Bed 7:</strong> marked discharged, but the note still has an active feeding and supplement plan. Gestation is written as "33w7d".</li><li><strong>Bed 8:</strong> on oxygen in the treatment list, but SpO2 96% is recorded on RA.</li><li><strong>Bed 10:</strong> BW 5 kg for a term baby is unusual; please confirm.</li><li><strong>Beds 4 and 9:</strong> IVH is written as grade II with grade 3 arrowed beside it; confirm the current grade.</li></ul></div></section>
+</div>
 <div id="empty">No beds match your search.</div>
 </main>
+</div>
+<footer class="site-footer">Build By Bonheur Mwizerwa, Founder of <a href="https://www.boldpeakshub.com" target="_blank" rel="noopener">Boldpeaks Hub</a></footer>
+<script src="bedside/sources.js"></script>
+<script src="bedside/data/neo-1.js"></script>
+<script src="bedside/data/neo-2.js"></script>
+<script src="bedside/data/neo-3.js"></script>
+<script src="bedside/data/neo-4.js"></script>
+<script src="bedside/data/neo-5.js"></script>
+<script src="bedside/data/neo-6.js"></script>
+<script src="bedside/data/neo-7.js"></script>
+<script src="bedside/data/neo-8.js"></script>
+<script src="bedside/data/neo-9.js"></script>
+<script src="bedside/data/neo-10.js"></script>
+<script src="bedside/data/neo-11.js"></script>
+<script src="bedside/data/neo-12.js"></script>
+<script src="bedside/data/neo-13.js"></script>
+<script src="bedside/bedside.js"></script>
 <script>
 (function(){
-var cur='3',nav=document.getElementById('nav'),q=document.getElementById('q'),empty=document.getElementById('empty');
+var cur='3',lastW={im:'3',ped:'neo'},nav=document.getElementById('nav'),q=document.getElementById('q'),empty=document.getElementById('empty');
 function buildNav(){
   nav.innerHTML='<span class="hint">Click a bed</span>';
   var secs=document.querySelectorAll('#ward'+cur+' section');
@@ -2176,15 +2745,38 @@ function buildNav(){
 function filter(){
   var t=q.value.trim().toLowerCase(),shown=0;
   document.querySelectorAll('#ward'+cur+' section').forEach(function(s){
-    var ok=!t||s.textContent.toLowerCase().indexOf(t)>-1;
+    var ok=!t||(s.querySelector('h2').textContent+' '+s.querySelector('.n').textContent).toLowerCase().indexOf(t)>-1;
     s.style.display=ok?'':'none';if(ok)shown++;
   });
   empty.style.display=shown?'none':'block';
   buildNav();
 }
+function counts(){
+  var tot=0;
+  ['3','4','neo'].forEach(function(w){
+    var secs=[].filter.call(document.querySelectorAll('#ward'+w+' section'),function(x){return x.dataset.bed!=='Check';});
+    var dis=secs.filter(function(x){return /DISCHARGED/i.test(x.querySelector('.tag')?x.querySelector('.tag').textContent:'');}).length;
+    tot+=secs.length;
+    var el=document.querySelector('[data-count="'+w+'"]');
+    if(el)el.textContent=secs.length+(secs.length===1?' bed':' beds')+(dis?' · '+dis+' discharged':'');
+  });
+  document.querySelector('[data-stat="beds"]').textContent=tot;
+}
+var homeEl=document.getElementById('home'),appEl=document.getElementById('app');
+function showHome(){
+  homeEl.hidden=false;appEl.hidden=true;
+  try{history.replaceState(null,'','#home');}catch(e){}
+  window.scrollTo(0,0);
+}
+function divOf(w){return w==='neo'?'ped':'im';}
 function show(w,noScroll){
-  cur=w;
-  ['3','4'].forEach(function(x){
+  homeEl.hidden=true;appEl.hidden=false;
+  cur=w;var d=divOf(w);lastW[d]=w;
+  ['im','ped'].forEach(function(x){
+    document.getElementById('d'+x).setAttribute('aria-selected',x===d?'true':'false');
+    document.getElementById('sub'+x).classList.toggle('on',x===d);
+  });
+  ['3','4','neo'].forEach(function(x){
     document.getElementById('ward'+x).classList.toggle('on',x===w);
     document.getElementById('t'+x).setAttribute('aria-selected',x===w?'true':'false');
   });
@@ -2193,9 +2785,13 @@ function show(w,noScroll){
   if(!noScroll)window.scrollTo(0,0);
 }
 document.querySelectorAll('.tabs button').forEach(function(b){b.addEventListener('click',function(){show(b.dataset.w);});});
+document.querySelectorAll('.divs button').forEach(function(b){b.addEventListener('click',function(){show(lastW[b.dataset.d]);});});
 q.addEventListener('input',filter);
-function fromHash(){show(location.hash==='#ward4'?'4':'3',true);}
+document.querySelectorAll('.unit').forEach(function(b){b.addEventListener('click',function(){show(b.dataset.go);});});
+function fromHash(){var h=location.hash;
+  if(h==='#ward3')show('3',true);else if(h==='#ward4')show('4',true);else if(h==='#wardneo')show('neo',true);else showHome();}
 window.addEventListener('hashchange',fromHash);
+counts();
 fromHash();
 })();
 </script>

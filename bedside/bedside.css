@@ -1,0 +1,139 @@
+/* Learn BedSide panel. Uses the page's theme variables (--card --ink --mut --acc --bd --bg).
+   Typeface: Inter (variable, bundled in bedside/fonts, so it works offline on the ward). */
+@font-face{font-family:"Inter";font-style:normal;font-weight:100 900;font-display:swap;src:url("fonts/Inter-latin-var.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+
+:root{--bs-ok:#14663c;--bs-okbg:#e2f3e9;--bs-chk:#7a4f00;--bs-chkbg:#fdf0cc;--bs-gap:#a3211a;--bs-gapbg:#fce6e3;--bs-out:#34459a;--bs-outbg:#e8ebfa;--bs-soft:#f6f8fa;--bs-font:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bs-ok:#7be0a8;--bs-okbg:#16301f;--bs-chk:#f2cf5b;--bs-chkbg:#3a2f0a;--bs-gap:#ff9a92;--bs-gapbg:#3d1815;--bs-out:#b3c0ff;--bs-outbg:#1d2347;--bs-soft:#1d2933}}
+:root[data-theme="dark"]{--bs-ok:#7be0a8;--bs-okbg:#16301f;--bs-chk:#f2cf5b;--bs-chkbg:#3a2f0a;--bs-gap:#ff9a92;--bs-gapbg:#3d1815;--bs-out:#b3c0ff;--bs-outbg:#1d2347;--bs-soft:#1d2933}
+
+/* Launch button */
+.bs-btn{display:inline-flex;align-items:center;gap:8px;font-family:var(--bs-font);font-weight:600;font-size:.9rem;letter-spacing:-.005em;padding:8px 15px;margin:0 0 12px;border-radius:99px;border:1.5px solid var(--acc);background:var(--card);color:var(--acc);cursor:pointer}
+.bs-btn:hover,.bs-btn:focus-visible{background:var(--acc);color:var(--card);outline:none}
+.bs-btn svg{width:16px;height:16px;flex:none}
+
+/* Dialog shell */
+dialog.bs{padding:0;border:1px solid var(--bd);border-radius:16px;background:var(--bs-soft);color:var(--ink);width:min(900px,calc(100vw - 16px));max-height:calc(100vh - 16px);max-height:calc(100dvh - 16px);box-shadow:0 20px 60px rgba(0,0,0,.35);overflow:hidden;
+  font-family:var(--bs-font);font-size:16px;line-height:1.6;letter-spacing:-.003em;font-optical-sizing:auto;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+dialog.bs[open]{display:flex;flex-direction:column}
+dialog.bs::backdrop{background:rgba(10,18,26,.55)}
+dialog.bs *{box-sizing:border-box}
+dialog.bs button{font-family:inherit}
+
+/* Header */
+.bs-head{padding:20px 24px 12px;background:var(--card);display:flex;gap:16px;align-items:flex-start}
+.bs-eyebrow{margin:0 0 6px;font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--acc)}
+.bs-head h2{margin:0;font-size:1.4rem;font-weight:700;line-height:1.25;letter-spacing:-.02em;color:var(--ink)}
+.bs-head .bs-sub{margin:6px 0 0;font-size:.875rem;line-height:1.45;color:var(--mut)}
+.bs-x{margin-left:auto;flex:none;font-size:1.4rem;line-height:1;width:40px;height:40px;border-radius:10px;border:1px solid var(--bd);background:var(--bs-soft);color:var(--ink);cursor:pointer}
+.bs-x:hover,.bs-x:focus-visible{border-color:var(--acc);outline:none}
+
+/* Underline tabs */
+.bs-tabs{display:flex;gap:4px;padding:0 16px;background:var(--card);border-bottom:1px solid var(--bd);overflow-x:auto;flex:none;scrollbar-width:none}
+.bs-tabs::-webkit-scrollbar{display:none}
+.bs-tabs button{flex:none;font-size:.9375rem;font-weight:600;padding:12px 12px 11px;margin-bottom:-1px;border:0;border-bottom:3px solid transparent;border-radius:0;background:none;color:var(--mut);cursor:pointer;white-space:nowrap}
+.bs-tabs button:hover{color:var(--ink)}
+.bs-tabs button[aria-selected="true"]{color:var(--acc);border-bottom-color:var(--acc)}
+.bs-tabs button:focus-visible{outline:2px solid var(--acc);outline-offset:-2px;border-radius:6px}
+
+/* Body */
+.bs-body{overflow-y:auto;padding:22px 24px 28px;-webkit-overflow-scrolling:touch;flex:1;font-size:1rem;line-height:1.65}
+.bs-body h3{margin:28px 0 12px;font-size:1.125rem;font-weight:700;letter-spacing:-.015em;color:var(--ink)}
+.bs-body h3:first-child{margin-top:0}
+.bs-body p{margin:0 0 14px}
+.bs-body strong,.bs-body b{font-weight:650}
+.bs-lead{font-size:1.0625rem;line-height:1.7;color:var(--ink)}
+.bs-intro{font-size:.9375rem;line-height:1.6;color:var(--mut)}
+.bs-note{display:flex;gap:12px;align-items:flex-start;font-size:.8125rem;line-height:1.5;color:var(--mut);border-top:1px solid var(--bd);padding:10px 24px;background:var(--card);flex:none}
+
+/* Main findings (numbered) */
+.bs-find{list-style:none;margin:0 0 24px;padding:0;counter-reset:f;border-top:1px solid var(--bd)}
+.bs-find li{counter-increment:f;display:grid;grid-template-columns:28px 1fr;gap:14px;align-items:start;padding:14px 0;border-bottom:1px solid var(--bd)}
+.bs-find li::before{content:counter(f);display:grid;place-items:center;width:28px;height:28px;margin-top:1px;border-radius:50%;background:var(--acc);color:var(--card);font-size:.8125rem;font-weight:700}
+
+/* Cards */
+.bs-card{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:16px 18px;margin:0 0 14px}
+.bs-confirm{border-left:5px solid var(--bs-chk);background:var(--card)}
+.bs-confirm h3{color:var(--bs-chk);margin:0 0 4px;font-size:1.0625rem}
+.bs-confirm ul{margin:0;padding:0;list-style:none}
+.bs-confirm li{margin:0;padding:14px 0;border-top:1px solid var(--bd)}
+.bs-confirm li:first-child{border-top:0}
+.bs-confirm li b{display:block;margin-bottom:3px;font-size:1rem}
+.bs-nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
+.bs-num{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:14px 16px}
+.bs-num b{display:block;margin-bottom:4px;font-size:.75rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--mut)}
+.bs-num span{display:block;font-weight:600;line-height:1.45;font-variant-numeric:tabular-nums}
+.bs-num small{display:block;margin-top:4px;color:var(--mut);font-size:.875rem;line-height:1.5}
+
+/* Status chips */
+.bs-chip{display:inline-flex;align-items:center;gap:5px;font-size:.8125rem;font-weight:700;letter-spacing:0;padding:3px 11px;border-radius:99px;white-space:nowrap;line-height:1.4}
+.bs-chip.aligned,.bs-chip.resolved{background:var(--bs-okbg);color:var(--bs-ok)}
+.bs-chip.check,.bs-chip.watch{background:var(--bs-chkbg);color:var(--bs-chk)}
+.bs-chip.gap,.bs-chip.active{background:var(--bs-gapbg);color:var(--bs-gap)}
+.bs-chip.outside{background:var(--bs-outbg);color:var(--bs-out)}
+
+/* Problems */
+details.bs-prob{background:var(--card);border:1px solid var(--bd);border-radius:12px;margin:0 0 12px}
+details.bs-prob>summary{cursor:pointer;padding:14px 18px;display:flex;gap:12px;align-items:center;font-weight:650;font-size:1.0625rem;list-style:none;line-height:1.4}
+details.bs-prob>summary::-webkit-details-marker{display:none}
+details.bs-prob>summary::before{content:"\25B8";color:var(--acc);flex:none;transition:transform .15s}
+details.bs-prob[open]>summary::before{transform:rotate(90deg)}
+details.bs-prob>summary .bs-chip{margin-left:auto}
+.bs-pbody{padding:0 18px 16px}
+.bs-pbody h4{margin:18px 0 8px;font-size:.75rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--mut)}
+.bs-pbody ul{margin:0;padding-left:20px}
+.bs-pbody li{margin:0 0 8px}
+.bs-ddx{display:grid;gap:10px}
+.bs-dx{border:1px solid var(--bd);border-radius:10px;padding:12px 14px;background:var(--bs-soft)}
+.bs-dx b{display:block;margin-bottom:4px}
+.bs-dx div{font-size:.9375rem;line-height:1.55}
+.bs-for::before{content:"For: ";font-weight:700;color:var(--bs-ok)}
+.bs-against::before{content:"Against: ";font-weight:700;color:var(--bs-gap)}
+
+/* Plan vs protocol */
+.bs-legend{display:flex;flex-wrap:wrap;gap:8px 18px;margin:0 0 18px;font-size:.9rem;color:var(--mut)}
+.bs-legend span{display:inline-flex;align-items:center;gap:8px}
+.bs-cmp{--vc:var(--bs-chk);background:var(--card);border:1px solid var(--bd);border-left:5px solid var(--vc);border-radius:12px;padding:16px 18px 14px;margin:0 0 16px}
+.bs-cmp.aligned{--vc:var(--bs-ok)}.bs-cmp.check{--vc:var(--bs-chk)}.bs-cmp.gap{--vc:var(--bs-gap)}.bs-cmp.outside{--vc:var(--bs-out)}
+.bs-cmp header{padding:0;margin:0 0 6px;max-width:none;display:flex;gap:8px 12px;align-items:flex-start;justify-content:space-between}
+.bs-cmp h4{margin:0;font-size:1.0625rem;font-weight:700;line-height:1.35;letter-spacing:-.012em}
+.bs-cmp header .bs-chip{flex:none;margin-left:auto}
+.bs-row{display:grid;grid-template-columns:128px 1fr;gap:4px 16px;padding:11px 0;border-top:1px solid var(--bd);font-size:.96875rem;line-height:1.6}
+.bs-row:first-of-type{border-top:0}
+.bs-row b{font-size:.75rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--mut);padding-top:3px}
+.bs-row.sug{background:var(--bs-soft);border-radius:8px;border-top:0;margin:4px -8px 0;padding:11px 8px}
+.bs-row.sug b{color:var(--acc)}
+@media (max-width:600px){
+  dialog.bs{font-size:15.5px;border-radius:14px}
+  .bs-head{padding:16px 16px 10px}
+  .bs-head h2{font-size:1.2rem}
+  .bs-body{padding:16px 16px 24px}
+  .bs-note{padding:8px 16px;font-size:.75rem;line-height:1.4}
+  .bs-legend{gap:8px 14px;font-size:.84rem}
+  .bs-head .bs-sub{font-size:.8125rem}
+  .bs-tabs button{font-size:.875rem;padding:11px 10px 10px}
+  .bs-tabs{padding:0 8px}
+  .bs-row{grid-template-columns:1fr;gap:2px}
+  .bs-row.sug{margin:4px -6px 0;padding:10px 6px}
+  .bs-cmp{padding:14px 14px 12px}
+  .bs-find li{gap:12px}
+}
+
+/* Citation chips */
+.bs-refs{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.bs-ref{font-size:.8125rem;font-weight:600;line-height:1.4;padding:4px 10px;border-radius:8px;border:1px solid var(--bd);background:var(--bs-soft);color:var(--acc);text-decoration:none}
+a.bs-ref:hover,a.bs-ref:focus-visible{background:var(--acc);color:var(--card);outline:none}
+.bs-ref.gen{color:var(--mut);border-style:dashed}
+
+/* Next steps, tips, sources */
+.bs-steps{margin:0 0 14px;padding:0;list-style:none}
+.bs-steps li{display:flex;gap:12px;background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:13px 16px;margin:0 0 10px}
+.bs-steps li::before{content:"\25A1";color:var(--acc);font-weight:700;flex:none;line-height:1.6}
+.bs-tip{border-left:4px solid var(--acc);background:var(--card);border-radius:0 12px 12px 0;padding:12px 16px;margin:0 0 12px}
+.bs-src{display:grid;gap:12px}
+.bs-src a{color:var(--acc);font-weight:600}
+
+/* Dismissible footer notice (stays hidden until the page is reloaded) */
+.bs-note[hidden]{display:none}
+.bs-note span{flex:1}
+.bs-note-x{flex:none;width:32px;height:32px;margin:-4px -6px -4px 0;font-size:1.25rem;line-height:1;border-radius:8px;border:1px solid var(--bd);background:var(--bs-soft);color:var(--mut);cursor:pointer}
+.bs-note-x:hover,.bs-note-x:focus-visible{color:var(--ink);border-color:var(--acc);outline:none}
